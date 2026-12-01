@@ -1,10 +1,10 @@
 # AURA member-owned research handoff
 
-Package `AURA-W01-20261202`, version `1.1.0`, prepared 2026-12-02 in Asia/Shanghai.
+Package `AURA-W01-20261202`, version `1.1.1`, prepared 2026-12-02 in Asia/Shanghai.
 
 [Chinese member entry](START_HERE.zh-CN.md) · [From-zero project primer](AURA_FROM_ZERO.zh-CN.md) · [Research continuation](CONTINUE_RESEARCH.zh-CN.md) · [Task registry](task_registry.json).
 
-Version 1.1 replaces the two fixed newcomer assignments with open exploration entries. 宁文豪's expressed interests are perception and adaptive learning; tactile sensing is a candidate suggested by the coordinator. Both newcomers may choose other interests. This is a proposed starting structure, not accepted assignments or a new experiment authorization.
+Version 1.1 gives 宁文豪 and 陈家琪 open exploration entries. 宁文豪's expressed interests are perception and adaptive learning; tactile sensing is a candidate suggested by the coordinator. 陈家琪's interests remain to be confirmed. Both may choose freely. This is a proposed starting structure, not accepted assignments or a new experiment authorization.
 
 Each self-contained member packet now embeds project reasoning, a beginner on-ramp, scope/evidence limits and a continuation procedure. The AI helps select a small question, explain one mechanism, and leave a persistent personal research state with concrete next options and a next 20-minute action. The member selects the direction. No access to the coordinator's private chat/account is presumed.
 
@@ -18,6 +18,6 @@ Subsequent weeks follow the member's question and actual evidence. The AI propos
 
 ## Integrity and versions
 
-Run `python tools/check_package.py` after extracting the ZIP; Python 3.9+ standard library only. It checks hashes, source identities, packet consistency, continuation fields, stable aliases, reduced data and local links. It does not validate an AI's behavior, a model or a robot. ZIP filename v1 denotes the major version; MANIFEST.json records exact version 1.1.0. Old package bytes remain accessible at the prior Git commit.
+Run `python tools/check_package.py` after extracting the ZIP; Python 3.9+ standard library only. It checks hashes, source identities, packet consistency, continuation fields, stable aliases, reduced data and local links. It does not validate an AI's behavior, a model or a robot. ZIP filename v1 denotes the major version; MANIFEST.json records exact version 1.1.1. Old package bytes remain accessible at the prior Git commit.
 
 When updating, change facts/task registries and all affected member packets together, bump the version, regenerate identities/ZIP and keep history. This package does not include third-party paper full texts or claim native execution. The reported runtime pause and existing scientific scope remain in force until appropriately reconciled by their actual owners.

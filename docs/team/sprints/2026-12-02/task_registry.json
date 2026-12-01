@@ -1,6 +1,6 @@
 {
   "package_id": "AURA-W01-20261202",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "plan_status": "PROPOSED_PENDING_MEMBER_ACCEPTANCE",
   "member_exploration_policy": "member_owned_interest_no_mandatory_m8_or_model_comparison",
   "tasks": [
@@ -43,7 +43,7 @@
       "limits": "本任务不要求重新设计完整AURA架构，也不把一周内完成全部末端、模型和真机系统作为默认目标。",
       "first_action": "先把五个任务、现有证据和未知依赖排成一页，向实际成员收集时间/设备。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",
@@ -90,7 +90,7 @@
       "limits": "不新增VLA/WM/WAM/memory实验，不自动消费fresh evaluation seeds；公开包不包含SSH地址、账号、口令或令牌。",
       "first_action": "制作一张“旧文件说什么 / 操作人报告什么 / 现在需要检查什么”的三列表，随后核对现状。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",
@@ -136,7 +136,7 @@
       "limits": "一周最小目标是可靠接口与一个基础序列，不承诺完成完整自主拣选；不要从S06的Panda仿真配置猜测新真机型号。",
       "first_action": "填入实际机械臂型号和官方文档链接，再画出一次move请求的输入/反馈流程。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",
@@ -183,7 +183,7 @@
       "limits": "探索由你选择，不需要先掌握M8或证明题目立即能接入原型。触觉不是已分配课题；来源/数据/设备未知时先解释与查证。",
       "first_action": "用项目中的一个具体操作例子，选出一个你最想知道“为什么/怎样”的问题，再找一个可实际阅读的一手入口。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",
@@ -197,8 +197,8 @@
     {
       "id": "AURA-W01-EXPLORE-OPEN",
       "slug": "evidence",
-      "owner": "另一位成员（姓名/兴趣待确认，方向自选）",
-      "title": "个人探索入口：选方向、理解机制、继续推进",
+      "owner": "陈家琪（个人探索入口，方向自选）",
+      "title": "陈家琪：自主选题、理解机制与持续研究",
       "question": "我想理解操作智能的哪一部分，怎样从一个具体问题开始而不依赖负责人完整聊天背景？",
       "minimum": [
         "从项目导读建立基本理解，选择一个自己感兴趣的问题；表外方向也可以提出。",
@@ -218,7 +218,7 @@
         "个人状态足以让本人的AI或另一个AI接续；下一步具有输入、开始方式和小成果。"
       ],
       "unknowns": [
-        "成员姓名与当前兴趣",
+        "当前兴趣与想研究的问题",
         "相关基础、本周时间与设备",
         "已经有的个人材料和可访问来源"
       ],
@@ -231,7 +231,7 @@
       "limits": "这是自主探索入口，不是M8作业；任何既有实验分析都只是可选方向。无需知道负责人私有聊天内容才可开始。",
       "first_action": "选一个日常操作现象，写下自己好奇的问题；由AI帮助找一个能实际阅读的方法例子。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",

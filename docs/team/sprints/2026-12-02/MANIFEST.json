@@ -1,6 +1,6 @@
 {
   "package_id": "AURA-W01-20261202",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "prepared_date": "2026-12-02",
   "timezone": "Asia/Shanghai",
   "scope": "proposed_task_handoff_not_completed_member_work",
@@ -15,7 +15,7 @@
     },
     "AI_CONTRACT.md": {
       "bytes": 3438,
-      "sha256": "c4ee0b9ed57277ed0ccba089721e7df9ce33f93dcc41e474828b7c6b7bcb851b"
+      "sha256": "dccf2d34298e36f7dbccfae8abb1cb99aa0a791ca06c80bd6c2d08f43dab9c9a"
     },
     "AURA_FROM_ZERO.zh-CN.md": {
       "bytes": 3672,
@@ -30,52 +30,52 @@
       "sha256": "e57b5c0087eff53a841e21403c1e2bf12c32b9cfcc6abd076d6b9ab6fda0d7a5"
     },
     "GROUP_MESSAGES.zh-CN.md": {
-      "bytes": 753,
-      "sha256": "faf5fd354fe91bd2aea38959808a318e5b05c318add878f5be24f009b1ae856b"
+      "bytes": 731,
+      "sha256": "1e526ae2e6d043e5c7380b60adc8c39d0eb7a8494b78f70859062d30f80fa158"
     },
     "README.md": {
-      "bytes": 2991,
-      "sha256": "a415d042f8edcaa0ee5f803736e2a967597daf56142b8a863a3ec31ace2caed1"
+      "bytes": 2999,
+      "sha256": "ec047c60c0fcb66ccc34e1afeee88f9379e4c808780a6edb5af50a151315e647"
     },
     "SOURCES.md": {
-      "bytes": 7354,
-      "sha256": "78317ce8f64a9dc675ccf636443a02687869d4ccfacadd3be7e26a0aeb5098b2"
+      "bytes": 7372,
+      "sha256": "3b934db0b64ee9b5482c8fb0293b1f3f52bcece9a4cc8876958624ce02d812f8"
     },
     "START_HERE.zh-CN.md": {
-      "bytes": 3694,
-      "sha256": "9221b0f7e7eb963ace1da7525b16f10fd95c7185a881ad1dcc10013e818aa6ee"
+      "bytes": 3691,
+      "sha256": "d9f9bef569b965b17d10e4d8bcafbed7a0047ac652b191fe34e8ee35239b654f"
     },
     "WORKFLOW.zh-CN.md": {
       "bytes": 2310,
       "sha256": "48f6997c06907d23b5cf80a4e57c420bebe14c2c8becf87fe95a71f4b175ad52"
     },
     "facts.json": {
-      "bytes": 4356,
-      "sha256": "3a4415423adf6cf6131dd19f450c94b2892ff724e9d9cb3a5825cbd4cd0626e6"
+      "bytes": 4352,
+      "sha256": "c8134521cfcb0c0773f896210113bc632189edf71de401d85c86a46e3a578732"
     },
     "optional/M8_FROM_ZERO.zh-CN.md": {
       "bytes": 13183,
-      "sha256": "1d0ae3fdb084b946136bafe1b320ae97a421ae32f077c505d6742bf78d23cdac"
+      "sha256": "a41724994882316a92591a865f0aecd1005dc473175e2d7e9b0e3a20096420d2"
     },
     "packets/arm.zh-CN.md": {
-      "bytes": 19283,
-      "sha256": "690ce895906c0b1fedc79e4d0d05d2bdd2938e0432d5864bab9c24e5bc4ab39c"
+      "bytes": 19279,
+      "sha256": "ab3933205d5b485a9aa7b9c993c8fde62de6dc44cee5e2c105686b7cdddf312b"
     },
     "packets/evidence.zh-CN.md": {
-      "bytes": 23305,
-      "sha256": "cc5d006a44e898f33cd918bc4b27eca5c8e3012e3ff29e37bf4e7a0153ff63f2"
+      "bytes": 23291,
+      "sha256": "ffad60e80bc3ac7e05aa8fcdd2f4293bbb53d7034bddf03a7f2991dbed74634e"
     },
     "packets/lead.zh-CN.md": {
-      "bytes": 19109,
-      "sha256": "923ac3f06366a9fadc503630dc78f20c1333be107ed2d9cacfe2d6a900006750"
+      "bytes": 19105,
+      "sha256": "ca03a150f6848848e2cc4eefc3d1f1e554cbb6e35e55dfe7738a5ac277fa2060"
     },
     "packets/routes.zh-CN.md": {
-      "bytes": 23525,
-      "sha256": "dfac0fac3a73a97dfdb5f32d6f612cc3cedc807d3af5629868066e20f39afc08"
+      "bytes": 23521,
+      "sha256": "cbee792f0351e5a75ffdf73cb3afa5c2683a0b297500557c9b579ae1dd042d56"
     },
     "packets/runtime.zh-CN.md": {
-      "bytes": 19457,
-      "sha256": "e64144092f074d723ffd655af7759c7d68cb5f124e7d31eafdd5bd09ae7e00c0"
+      "bytes": 19453,
+      "sha256": "7a8bdb2e8b3c42c574271725ad285be69f9f8751ae1b2e10e27dad9e8839af4c"
     },
     "sources/architecture_evolution.txt": {
       "bytes": 5520,
@@ -122,8 +122,8 @@
       "sha256": "ed55d6c61f1aa7665c1a081193d81c255ed823cfe70b5fd5277efef4cd4137d4"
     },
     "task_registry.json": {
-      "bytes": 14298,
-      "sha256": "ce76e9f67d95e9e12a68dd6731eb184b626820b133f2ec4d8d3844ed8b4099c8"
+      "bytes": 14288,
+      "sha256": "5eb4257d1f8c16e06d4f9e5148f2f9e6ddcee89320e3f9020f6c8ec8a7cc27dc"
     },
     "templates/MEMBER_STATE.md": {
       "bytes": 641,
@@ -135,7 +135,7 @@
     },
     "templates/result_receipt.json": {
       "bytes": 640,
-      "sha256": "83d768c3a97a4d5513cd41eee7a71b81a1fc29b40a23a5b9562f82a953e2a7a2"
+      "sha256": "af5895a059500eb412765f482b9c0f3c1397b6694bcddd47cf6e7e10d084aa0b"
     },
     "templates/route_comparison.csv": {
       "bytes": 230,
