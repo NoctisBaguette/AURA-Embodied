@@ -6,6 +6,14 @@ Research project exploring generalizable physical agents through adaptive manipu
 
 ---
 
+## Team start
+
+[首周成员入口：选择任务并交给自己的AI](docs/team/sprints/2026-12-02/START_HERE.zh-CN.md) · [Team workflow](docs/team/README.md) · [English package overview](docs/team/sprints/2026-12-02/README.md).
+
+The December 2 package contains proposed tasks, portable AI handoffs and pinned evidence inputs. Assignment acceptance and live runtime state remain to be confirmed; publishing it does not run experiments.
+
+---
+
 ## Research Direction
 
 **Adaptive Robotic Manipulation Intelligence**
