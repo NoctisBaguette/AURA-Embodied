@@ -1,5 +1,7 @@
 # AURA-Embodied Frontier Watch
 
+**Supplementary source reading — December 2, 2026:** [WeChat intake and first technical readings](2026/2026-12-02-reading-notes.md). Four original-source checks and a discussion of experience, transfer and adaptation; literature work, not reproduced results.
+
 **Newest bilingual watch — November 26, 2026:** [English](2026/2026-11-26.md) · [中文](2026/2026-11-26.zh-CN.md) · [HQ/Core handoff](2026/2026-11-26-handoff.md) · [中文交接](2026/2026-11-26-handoff.zh-CN.md) · [radar](CURRENT.md). No change to current M9a; AgenticTask withdrawn Nov24.
 
 **Previous bilingual Frontier Watch — November 19, 2026:** [English full report](2026/2026-11-19.md) · [中文周报](2026/2026-11-19.zh-CN.md) · [HQ/Core/team handoff](2026/2026-11-19-handoff.md) · [中文决策与分工交接](2026/2026-11-19-handoff.zh-CN.md) · [current radar](CURRENT.md) · [中文雷达](CURRENT.zh-CN.md). Current 06-01 M9a commissioning authorization remains unchanged; new policy/transfer research is NOT a new experiment authorization.
