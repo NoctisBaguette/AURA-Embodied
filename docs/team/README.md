@@ -21,3 +21,7 @@ Official GitHub reference: [GitHub flow](https://docs.github.com/en/get-started/
 ## Continuing personal research
 
 Use the [research loop](sprints/2026-12-02/CONTINUE_RESEARCH.zh-CN.md) and [personal state template](sprints/2026-12-02/templates/MEMBER_STATE.md). A completed small stage leads to a member-selected next question; it does not end a research direction or require the coordinator to invent every next task.
+
+## Review and competition
+
+[Confirmed review requirements and first competition target](sprints/2026-12-02/notices/REVIEW_AND_COMPETITION.zh-CN.md). Zero Point written submission is due Dec 14, 23:59 Asia/Shanghai; Challenge Cup unit/deadline is pending.

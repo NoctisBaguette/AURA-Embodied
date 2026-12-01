@@ -41,12 +41,27 @@ def check(root: Path) -> dict:
         require(git_hash == item['git_blob_sha'], f"Source Git blob: {item['id']}")
         require(item['ref'] in item['url'], f"Unpinned source: {item['id']}")
 
+    notice_path = root / 'notices/source_index.json'
+    notice_ids = set()
+    if notice_path.exists():
+        notices = json.loads(notice_path.read_text(encoding='utf-8'))
+        notice_ids = {n['id'] for n in notices}
+        require(len(notice_ids) == 4, 'Official notice provenance missing')
+        for notice in notices:
+            require(re.fullmatch('[0-9a-f]{64}', notice['sha256']) is not None, 'Invalid notice source identity')
+            require(notice['original_bundled'] is False, 'Private notices/screenshots unexpectedly bundled')
+        requirements = json.loads((root / 'notices/requirements.json').read_text(encoding='utf-8'))
+        require(requirements['midterm']['deadline'] == '2026-12-14T23:59:00+08:00', 'Wrong official midterm deadline')
+        require(requirements['midterm']['format'] == 'teacher_written_review', 'Midterm format drift')
+        require(sum(requirements['midterm']['scoring'].values()) == 100, 'Rubric total mismatch')
+        require(requirements['challenge_cup']['department_route_deadline'] is None, 'Unconfirmed local deadline invented')
+
     facts = json.loads((root / 'facts.json').read_text(encoding='utf-8'))
     registry = json.loads((root / 'task_registry.json').read_text(encoding='utf-8'))
     tasks = registry['tasks']
     require(len(tasks) == 5 and len({t['id'] for t in tasks}) == 5, 'Exactly five distinct task IDs required')
     require(registry['version'] == manifest['version'], 'Registry version mismatch')
-    require({s for f in facts for s in f['sources']} <= source_ids | {'O01', 'O02', 'P01'}, 'Unknown fact source ID')
+    require({s for f in facts for s in f['sources']} <= source_ids | notice_ids | {'O01', 'O02', 'O03', 'P01'}, 'Unknown fact source ID')
     contract = (root / 'AI_CONTRACT.md').read_text(encoding='utf-8')
     contract_body = contract.split('## 1. 启动时先核对', 1)[1].replace('\n## ', '\n### ')
     for task in tasks:
@@ -60,6 +75,9 @@ def check(root: Path) -> dict:
             require(fact['text'] in packet, f"Fact drift: {task['id']} / {fact['id']}")
         for heading in ['最小交付', '建议顺序', '如何判断完成', '未知输入与边界', '交付记录骨架']:
             require(heading in packet, f"Missing task section: {task['id']} / {heading}")
+        for field in ['minimum', 'unknowns']:
+            for item in task[field]:
+                require(item in packet, f"Task content drift: {task['id']} / {field}")
         require(set(task['sources']) <= source_ids, f"Unknown task sources: {task['id']}")
         require(task.get('continuation_required') is True, f"No continuation requirement: {task['id']}")
         require('next_20_min_action' in packet and 'next_options_with_inputs_effort_and_small_output' in packet,

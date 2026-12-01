@@ -1,0 +1,93 @@
+{
+  "version": "1.2.0",
+  "timezone": "Asia/Shanghai",
+  "checked_date": "2026-12-02",
+  "first_competition_target": "清华大学第四十五届挑战杯",
+  "midterm": {
+    "deadline": "2026-12-14T23:59:00+08:00",
+    "format": "teacher_written_review",
+    "components": {
+      "project_intro": "1 page using appendix 2",
+      "report": "recommended 3–5 pages using appendix 3",
+      "evidence": "selected as needed"
+    },
+    "submission": "one merged PDF",
+    "scoring": {
+      "stage_progress": 30,
+      "validation_and_evidence": 25,
+      "next_plan_feasibility": 20,
+      "problem_value_and_potential": 15,
+      "student_contribution_and_growth": 10
+    },
+    "content_anonymity": "remove names, student IDs and contact details from body and evidence; use role codes",
+    "scheme_generic_filename": "项目编号-项目简称-中期评审.pdf",
+    "current_collection_filename": "项目编号-项目简称-负责人姓名-学号-中期评审.pdf",
+    "organizer_review_copy_filename": "项目编号-中期评审.pdf",
+    "private_upload_link_in_public_package": false
+  },
+  "zero_point": {
+    "team_max": 6,
+    "leader": "current Dushi College undergraduate",
+    "dushi_member_share_min": 0.5,
+    "first_round_base_rmb_principle": 1500,
+    "approved_regular_supplement_rmb_range": [
+      500,
+      2500
+    ],
+    "first_round_base_plus_regular_cap_rmb": 4000,
+    "supplementary_admission_regular_support": "approved supplement only",
+    "special_funding": "separate application and approval",
+    "closure": "spring semester week 2",
+    "closure_does_not_uniformly_require": [
+      "paper_publication",
+      "startup_registration",
+      "competition_award"
+    ],
+    "admission_patent_required": false
+  },
+  "challenge_cup": {
+    "department_route_deadline": null,
+    "department_preliminary_principle": "by autumn teaching week 16 Sunday; local notice controls actual deadline",
+    "registered_group_route_deadline_literal": "2026-12-20 24:00",
+    "registered_group_route_deadline_iso": "2026-12-21T00:00:00+08:00",
+    "registered_group_route_eligibility": "group formally registered with a school department; AURA name alone does not establish eligibility",
+    "department_re_review_principle": "before spring semester week 2",
+    "reporting_unit_final_material_deadline": "2027-03-14T22:00:00+08:00",
+    "university_final_review_starts": "spring semester week 5",
+    "invention_category_requires": "physical object or model for exhibition",
+    "advisor_consent_required": true,
+    "authors_department_route_principle": {
+      "max": 6,
+      "first_min_share": 0.4,
+      "other_each_min_share": 0.1,
+      "co_first_max_authors_principle": 4
+    },
+    "forms_and_full_rules": "linked separately in notice; not supplied as separate files and not verified through the inaccessible share link",
+    "category_candidate_only": "科技发明制作类",
+    "session_candidates_only": [
+      "机械控制",
+      "人工智能"
+    ]
+  },
+  "pending_coordinator_inputs": {
+    "registered_zero_point_project_name": null,
+    "project_number": null,
+    "first_round_or_supplementary_admission": null,
+    "admission_date": null,
+    "original_approved_stage_goals": null,
+    "original_application": null,
+    "actual_funding_received_and_spent": null,
+    "challenge_cup_reporting_unit_and_route": null,
+    "department_actual_deadline": null,
+    "final_category_and_session": null,
+    "contribution_based_author_arrangement": null
+  },
+  "internal_planning_targets_not_official_deadlines": {
+    "member_progress_exchange": "2026-12-05",
+    "first_small_artifact": "2026-12-08",
+    "evidence_and_report_draft": "2026-12-10",
+    "advisor_review_and_content_freeze_target": "2026-12-12",
+    "anonymity_and_evidence_access_check": "2026-12-13",
+    "submission": "before official Dec 14 23:59 deadline"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "N01",
+    "supplied_filename": "清华大学笃实书院零点计划中期评审方案.docx",
+    "kind": "official_midterm_scheme_with_templates",
+    "sha256": "d9aaacfba61c0d1ef269ab035e39e5024a33b1683cb844056cf652518d0cac2f",
+    "bytes": 38412,
+    "checked_date": "2026-12-02",
+    "supplied_by": "coordinator",
+    "original_bundled": false,
+    "availability": "request_original_from_coordinator_if_source_verification_is_needed"
+  },
+  {
+    "id": "N02",
+    "supplied_filename": "附件1-清华大学笃实书院零点计划章程(3).docx",
+    "kind": "revised_zero_point_charter",
+    "sha256": "9a86c6df2eab8db19042262f18943234c9c69d9bfa3434727419905d66c46d9a",
+    "bytes": 30645,
+    "checked_date": "2026-12-02",
+    "supplied_by": "coordinator",
+    "original_bundled": false,
+    "availability": "request_original_from_coordinator_if_source_verification_is_needed"
+  },
+  {
+    "id": "N03",
+    "supplied_filename": "清华大学第四十五届“挑战杯”竞赛报名开始.pdf",
+    "kind": "45th_challenge_cup_launch_notice",
+    "sha256": "a8c3f977be945409cdb5d39563f375114edaa2eb6285512708830d41e7605a39",
+    "bytes": 6956911,
+    "checked_date": "2026-12-02",
+    "supplied_by": "coordinator",
+    "original_bundled": false,
+    "availability": "request_original_from_coordinator_if_source_verification_is_needed"
+  },
+  {
+    "id": "N04",
+    "supplied_filename": "image(2).webp",
+    "kind": "current_group_collection_instruction",
+    "sha256": "0f20481c5108aa14084fad8cacd3a13b05c64504ef800ee00513a23037f90b11",
+    "bytes": 82132,
+    "checked_date": "2026-12-02",
+    "supplied_by": "coordinator",
+    "original_bundled": false,
+    "availability": "request_original_from_coordinator_if_source_verification_is_needed"
+  }
+]
