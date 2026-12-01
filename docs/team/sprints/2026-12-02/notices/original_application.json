@@ -1,0 +1,65 @@
+{
+  "version": "1.3.0",
+  "source": "N05",
+  "record_kind": "original_application_not_admission_decision",
+  "declared_project_title": "AURA-Embodied:面向多场景迁移的自主机器人操作智能系统",
+  "pdf_creation_time": "2026-10-09T20:46:04+08:00",
+  "date_scope": "PDF metadata and archive timestamp; does not establish receipt/admission date",
+  "project_type_as_filed": "continuing project",
+  "declared_start": "2026-07",
+  "declared_horizon": "one academic year",
+  "team_size": 5,
+  "dushi_member_count": 3,
+  "dushi_member_percent": 60,
+  "goal_status": "application-stated; later reviewer/advisor adjustments not supplied",
+  "declared_phases": {
+    "current_semester": [
+      "continue intelligent picking system",
+      "complete the planned Ant LingBot challenge work",
+      "select the first transfer research question"
+    ],
+    "winter": [
+      "remote software, model and simulation experiments"
+    ],
+    "following_semester": [
+      "system integration",
+      "transfer evaluation",
+      "real-robot validation"
+    ]
+  },
+  "transfer_definition_as_filed": {
+    "keep_fixed": "the explicitly selected core mechanism",
+    "candidate_changes": [
+      "object",
+      "layout",
+      "task",
+      "policy",
+      "sensor configuration",
+      "end effector",
+      "embodiment"
+    ],
+    "record": [
+      "performance",
+      "additional data",
+      "training steps",
+      "task-specific modifications"
+    ],
+    "longer_term_expected_result": "transfer results and failure analysis across objects/environments and at least two task or scenario categories"
+  },
+  "pre_application_foundation_as_declared": [
+    "summer picking prototype/course records",
+    "AURA architecture and closed-loop placement/insertion/disturbance studies",
+    "Ant LingBot participation and model/data pipeline work"
+  ],
+  "division_as_filed": "current responsibilities + shared collaboration + dynamic exploration",
+  "hours_as_filed": "about 4–8 per person per normal teaching week; exam-period adjustment; not confirmation of current availability",
+  "support_requested_rmb": 25000,
+  "support_approved_rmb": null,
+  "support_spent_rmb": null,
+  "support_scope": "staged manipulation hardware/consumables/fabrication/sensing and setup; existing printing/server resources preferred",
+  "new_printer_planned_in_request": false,
+  "robot_arm_purchase_in_25000_budget": false,
+  "registered_project_number": null,
+  "actual_admission_date": null,
+  "branding": "working name may evolve; preserve filed title as historical baseline and describe formal changes"
+}

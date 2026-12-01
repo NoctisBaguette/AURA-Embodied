@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "timezone": "Asia/Shanghai",
   "checked_date": "2026-12-02",
   "first_competition_target": "清华大学第四十五届挑战杯",
@@ -70,17 +70,16 @@
     ]
   },
   "pending_coordinator_inputs": {
-    "registered_zero_point_project_name": null,
     "project_number": null,
     "first_round_or_supplementary_admission": null,
     "admission_date": null,
     "original_approved_stage_goals": null,
-    "original_application": null,
     "actual_funding_received_and_spent": null,
     "challenge_cup_reporting_unit_and_route": null,
     "department_actual_deadline": null,
     "final_category_and_session": null,
-    "contribution_based_author_arrangement": null
+    "contribution_based_author_arrangement": null,
+    "organizer_confirmation_or_adjustment_of_filed_title_and_goals": null
   },
   "internal_planning_targets_not_official_deadlines": {
     "member_progress_exchange": "2026-12-05",
@@ -89,5 +88,22 @@
     "advisor_review_and_content_freeze_target": "2026-12-12",
     "anonymity_and_evidence_access_check": "2026-12-13",
     "submission": "before official Dec 14 23:59 deadline"
+  },
+  "original_application_record": "notices/original_application.json",
+  "submitted_project_title": "AURA-Embodied:面向多场景迁移的自主机器人操作智能系统",
+  "submitted_application_phases": {
+    "current_semester": [
+      "continue intelligent picking system",
+      "complete the planned Ant LingBot challenge work",
+      "select the first transfer research question"
+    ],
+    "winter": [
+      "remote software, model and simulation experiments"
+    ],
+    "following_semester": [
+      "system integration",
+      "transfer evaluation",
+      "real-robot validation"
+    ]
   }
 }

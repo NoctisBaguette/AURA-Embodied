@@ -42,5 +42,17 @@
     "supplied_by": "coordinator",
     "original_bundled": false,
     "availability": "request_original_from_coordinator_if_source_verification_is_needed"
+  },
+  {
+    "id": "N05",
+    "supplied_filename": "filled original application PDF inside coordinator-provided ZIP; private member filename omitted",
+    "kind": "coordinator_identified_original_application",
+    "sha256": "9fc875048b80382158fe180c30d8fde1dd5a9b80d2037302db816780a7e514e3",
+    "bytes": 238502,
+    "checked_date": "2026-12-02",
+    "supplied_by": "coordinator",
+    "original_bundled": false,
+    "pdf_creation_metadata": "D:20261009204604+08'00'",
+    "availability": "private original retained by coordinator; not a public download"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "package_id": "AURA-W01-20261202",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "plan_status": "PROPOSED_PENDING_MEMBER_ACCEPTANCE",
   "member_exploration_policy": "member_owned_interest_no_mandatory_m8_or_model_comparison",
   "tasks": [
@@ -11,7 +11,7 @@
       "title": "研究协调与末端执行器阶段目标",
       "question": "这周五个人的工作如何形成可解释、可复查的研究证据，并与持续开发的拣选系统连接？",
       "minimum": [
-        "待原申报资料补齐后对照确认阶段目标；按官方模板准备1页简介、建议3–5页报告与选定证据，12-14 23:59前合PDF提交。",
+        "对照已提供的原申请表及后续确认/调整记录，按官方模板准备1页简介、建议3–5页报告与选定证据，12-14 23:59前合PDF提交。",
         "维护一页事实/结果/未完成项清单，把M8已有证据与本周新增证据分开。",
         "末端只选一个可交付节点，如几何干涉检查、方案比较或一个可检验部件；记录实际做了什么。",
         "12-08组织简短交叉讲解，保留材料链接和共同约定的下一步。",
@@ -30,7 +30,7 @@
         "后续工作有可接续的具体输入与小步骤，涉及共享资源时说明负责人依赖。"
       ],
       "unknowns": [
-        "原注册名称/编号、入选日期及原阶段目标（协调人稍后补充）",
+        "项目编号、实际入选日期及评议后有无确认/调整目标；原申请题名、阶段计划与前期基础已取得",
         "挑战杯申报单位、实际截止与类别/专场",
         "实际经费与可公开证据范围"
       ],
@@ -44,7 +44,7 @@
       "limits": "本任务不要求重新设计完整AURA架构，也不把一周内完成全部末端、模型和真机系统作为默认目标。",
       "first_action": "先把五个任务、现有证据和未知依赖排成一页，向实际成员收集时间/设备。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",
@@ -91,7 +91,7 @@
       "limits": "不新增VLA/WM/WAM/memory实验，不自动消费fresh evaluation seeds；公开包不包含SSH地址、账号、口令或令牌。",
       "first_action": "制作一张“旧文件说什么 / 操作人报告什么 / 现在需要检查什么”的三列表，随后核对现状。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",
@@ -137,7 +137,7 @@
       "limits": "一周最小目标是可靠接口与一个基础序列，不承诺完成完整自主拣选；不要从S06的Panda仿真配置猜测新真机型号。",
       "first_action": "填入实际机械臂型号和官方文档链接，再画出一次move请求的输入/反馈流程。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",
@@ -184,7 +184,7 @@
       "limits": "探索由你选择，不需要先掌握M8或证明题目立即能接入原型。触觉不是已分配课题；来源/数据/设备未知时先解释与查证。",
       "first_action": "用项目中的一个具体操作例子，选出一个你最想知道“为什么/怎样”的问题，再找一个可实际阅读的一手入口。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",
@@ -232,7 +232,7 @@
       "limits": "这是自主探索入口，不是M8作业；任何既有实验分析都只是可选方向。无需知道负责人私有聊天内容才可开始。",
       "first_action": "选一个日常操作现象，写下自己好奇的问题；由AI帮助找一个能实际阅读的方法例子。",
       "status": "PROPOSED_NOT_YET_ACCEPTED",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "planned_start": "2026-12-02",
       "proposed_check_in": "2026-12-05",
       "proposed_delivery": "2026-12-08",
@@ -245,5 +245,6 @@
     }
   ],
   "first_competition_target": "清华大学第四十五届挑战杯",
-  "official_midterm_deadline": "2026-12-14T23:59:00+08:00"
+  "official_midterm_deadline": "2026-12-14T23:59:00+08:00",
+  "filed_application_title": "AURA-Embodied:面向多场景迁移的自主机器人操作智能系统"
 }

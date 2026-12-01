@@ -1,6 +1,6 @@
 # Sources, project memory and limits
 
-Version 1.2.0, checked 2026-12-02. These are inspected repository snapshots, not live runtime status or a complete private-chat export.
+Version 1.3.0, checked 2026-12-02. These are inspected repository snapshots, not live runtime status or a complete private-chat export.
 
 | ID | Original path | Commit | Location |
 |---|---|---|---|
@@ -45,4 +45,14 @@ N01 = coordinator-supplied midterm scheme and all three appendices; N02 = revise
 - F16 [SUPPLIED_OFFICIAL_REQUIREMENT; N03] 挑战杯院系路线的截止时间与要求由申报单位通知；2026-12-20 24:00只适用于正式注册团体经校学生科协申报，不能当所有人的统一截止。院系复审原则在春季第2周前完成，报送单位须于2027-03-14 22:00前报完整终审材料，校级终审春季第5周开始。
 - F17 [SUPPLIED_OFFICIAL_REQUIREMENT; N03] 挑战杯科技发明制作类须有实物或模型参展且需导师同意。除校学生科协作品外，作者原则不超过6人，第一作者工作量至少40%，其他作者各至少10%；共同第一作者安排原则最多申报4人。实际署名与贡献需据实确认，不把零点5人名单自动当已确定竞赛署名。
 - F18 [SUPPLIED_OFFICIAL_REQUIREMENT; N01,N04] 送评PDF正文及佐证隐去姓名、学号和联系方式，用成员代号。当前群通知要求上传文件名包含负责人姓名/学号供科协核对，科协另制匿名送评副本；两个用途的文件名不能混淆。公开团队笔记保留实名不等于它们可直接充当匿名送评材料。
-- F19 [PENDING_COORDINATOR_INPUT; O03] 协调人将稍后补充正式项目资料。注册名称/编号、入选日期、原阶段目标、原申报材料、实际经费及挑战杯申报路线仍待确认；不得从讨论稿或团队愿景补造。
+- F19 [PARTIALLY_RESOLVED_APPLICATION_CONTEXT; N05] 已取得协调人确认的原报名材料，所填题名、原计划和前期基础可核对。项目编号、实际收件/入选日期、评议后确认或调整的目标、实际经费和挑战杯申报单位仍未见证明；原表不能替代录取/拨款记录。
+
+## Original application
+
+N05 is the coordinator-identified filled application PDF inside the supplied ZIP. Its generated timestamp is Oct 9, 2026; this is not proof of receipt/admission. The public summary omits the private member filename, contacts, IDs and signatures; originals are not bundled. Application plans/support requests are not acceptance, completion or approved funding. R03/R04 primary documentation links in the transfer note were read for tooling capabilities only, not locally executed.
+
+- F20 [ORIGINAL_APPLICATION_RECORD; N05] 原题名为“AURA-Embodied:面向多场景迁移的自主机器人操作智能系统”。填写为延续项目、2026年7月起、一学年。PDF生成元数据为2026-10-09 20:46:04北京时间，不能据此推定实际收件或入选日期；工作名称可演进，正式变更应保留旧题名并在推进计划/报告中说明。
+- F21 [ORIGINAL_APPLICATION_PLAN; N05] 原阶段安排：本学期推进拣选系统、完成计划中的灵波挑战赛工作并确定首个迁移问题；寒假主要远程软件、模型与仿真；下学期集成、迁移与真机验证。这些是原计划，不是已完成证明，也不是要求在12月8日前同时完成所有方向。
+- F22 [ORIGINAL_APPLICATION_RESEARCH_SCOPE; N05] 原表已把迁移定义为保持选定核心机制不变，测试新物体、布局、任务、策略、传感配置、末端或本体，并记录性能、新增数据、训练步骤及任务特定修改。至少两类任务/场景的结果是较长阶段预期；未先建立明确source→target对照，不把多个独立演示写成迁移已验证。
+- F23 [ORIGINAL_APPLICATION_BASELINE; N05,S02] 原申请已把暑期原型、闭环放置恢复、插入和外力扰动实验列为前期基础。中期应说明其后实际新增了什么；不得把M6/M7/M8或重新绘制旧数据改写成这周新完成的实验。原表写明主责方向＋共享协作＋动态探索，4–8小时是当时正常教学周计划，不是本周可用时间已确认。
+- F24 [ORIGINAL_SUPPORT_REQUEST_NOT_APPROVAL; N05,N02] 原表提出约25000元分阶段支持需求，主要用于操作硬件、传感、耗材、加工和场景搭建；优先使用现有打印/服务器，本次未计划买新打印机，25000元不含机械臂购置。这不是获批或已花金额；当前普通支持按修订章程执行，较高需求另走专项，低资源研究基线不应依赖整笔申请获批。

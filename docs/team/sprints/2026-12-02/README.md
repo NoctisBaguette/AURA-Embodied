@@ -1,6 +1,6 @@
 # AURA member-owned research handoff
 
-Package `AURA-W01-20261202`, version `1.2.0`, prepared 2026-12-02 in Asia/Shanghai.
+Package `AURA-W01-20261202`, version `1.3.0`, prepared 2026-12-02 in Asia/Shanghai.
 
 [Chinese member entry](START_HERE.zh-CN.md) · [From-zero project primer](AURA_FROM_ZERO.zh-CN.md) · [Research continuation](CONTINUE_RESEARCH.zh-CN.md) · [Task registry](task_registry.json).
 
@@ -18,10 +18,14 @@ Subsequent weeks follow the member's question and actual evidence. The AI propos
 
 ## Integrity and versions
 
-Run `python tools/check_package.py` after extracting the ZIP; Python 3.9+ standard library only. It checks hashes, source identities, packet consistency, continuation fields, stable aliases, reduced data and local links. It does not validate an AI's behavior, a model or a robot. ZIP filename v1 denotes the major version; MANIFEST.json records exact version 1.2.0. Old package bytes remain accessible at the prior Git commit.
+Run `python tools/check_package.py` after extracting the ZIP; Python 3.9+ standard library only. It checks hashes, source identities, packet consistency, continuation fields, stable aliases, reduced data and local links. It does not validate an AI's behavior, a model or a robot. ZIP filename v1 denotes the major version; MANIFEST.json records exact version 1.3.0. Old package bytes remain accessible at the prior Git commit.
 
 When updating, change facts/task registries and all affected member packets together, bump the version, regenerate identities/ZIP and keep history. This package does not include third-party paper full texts or claim native execution. The reported runtime pause and existing scientific scope remain in force until appropriately reconciled by their actual owners.
 
 ## First competition target
 
-The 45th Tsinghua Challenge Cup is the coordinator-confirmed first competition target. The department route and actual local deadline remain pending; Dec 20 at 24:00 is only the registered-group route. See [requirements and planning](notices/REVIEW_AND_COMPETITION.zh-CN.md). Original registration data/approved goals will be supplied later; leave them unknown. This package does not submit, register, seek funding or contact an advisor.
+The 45th Tsinghua Challenge Cup is the coordinator-confirmed first competition target. The department route and actual local deadline remain pending; Dec 20 at 24:00 is only the registered-group route. See [requirements and planning](notices/REVIEW_AND_COMPETITION.zh-CN.md). The original filled application is now checked; organizer project number/admission/approval adjustments and actual funding remain unknown. This package does not submit, register, seek funding or contact an advisor.
+
+## Filed application and affordable research
+
+[Original commitments and transfer options](notices/APPLICATION_AND_TRANSFER.zh-CN.md) reconciles the Oct 9 application with current work. The filed title is historical context; naming can evolve with documented formal changes. Source/target definitions and adaptation costs are required for a transfer claim; inexpensive offline or CPU work has correspondingly limited claims. The original RMB25,000 request is not an approval or a prerequisite for starting a bounded research question.

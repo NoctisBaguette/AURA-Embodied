@@ -1,6 +1,6 @@
 # AI collaboration contract / AI协作约定
 
-Version 1.2.0 · AURA-W01-20261202 · 2026-12-02 · Asia/Shanghai.
+Version 1.3.0 · AURA-W01-20261202 · 2026-12-02 · Asia/Shanghai.
 
 ## 1. 启动时先核对
 

@@ -46,7 +46,7 @@ def check(root: Path) -> dict:
     if notice_path.exists():
         notices = json.loads(notice_path.read_text(encoding='utf-8'))
         notice_ids = {n['id'] for n in notices}
-        require(len(notice_ids) == 4, 'Official notice provenance missing')
+        require({'N01', 'N02', 'N03', 'N04'} <= notice_ids, 'Official notice provenance missing')
         for notice in notices:
             require(re.fullmatch('[0-9a-f]{64}', notice['sha256']) is not None, 'Invalid notice source identity')
             require(notice['original_bundled'] is False, 'Private notices/screenshots unexpectedly bundled')
@@ -55,6 +55,15 @@ def check(root: Path) -> dict:
         require(requirements['midterm']['format'] == 'teacher_written_review', 'Midterm format drift')
         require(sum(requirements['midterm']['scoring'].values()) == 100, 'Rubric total mismatch')
         require(requirements['challenge_cup']['department_route_deadline'] is None, 'Unconfirmed local deadline invented')
+        application_path = root / 'notices/original_application.json'
+        if application_path.exists():
+            application = json.loads(application_path.read_text(encoding='utf-8'))
+            require('N05' in notice_ids, 'Original application source missing')
+            require(application['support_approved_rmb'] is None and application['support_spent_rmb'] is None,
+                    'Requested support confused with approval/spending')
+            require(application['goal_status'] == 'application-stated; later reviewer/advisor adjustments not supplied',
+                    'Application goals promoted to approval')
+            require(application['registered_project_number'] is None, 'Unverified project identifier invented')
 
     facts = json.loads((root / 'facts.json').read_text(encoding='utf-8'))
     registry = json.loads((root / 'task_registry.json').read_text(encoding='utf-8'))
