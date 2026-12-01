@@ -1,6 +1,6 @@
 # Sources, project memory and limits
 
-Version 1.3.0, checked 2026-12-02. These are inspected repository snapshots, not live runtime status or a complete private-chat export.
+Version 1.4.0, checked 2026-12-02. These are inspected repository snapshots, not live runtime status or a complete private-chat export.
 
 | ID | Original path | Commit | Location |
 |---|---|---|---|
@@ -56,3 +56,8 @@ N05 is the coordinator-identified filled application PDF inside the supplied ZIP
 - F22 [ORIGINAL_APPLICATION_RESEARCH_SCOPE; N05] 原表已把迁移定义为保持选定核心机制不变，测试新物体、布局、任务、策略、传感配置、末端或本体，并记录性能、新增数据、训练步骤及任务特定修改。至少两类任务/场景的结果是较长阶段预期；未先建立明确source→target对照，不把多个独立演示写成迁移已验证。
 - F23 [ORIGINAL_APPLICATION_BASELINE; N05,S02] 原申请已把暑期原型、闭环放置恢复、插入和外力扰动实验列为前期基础。中期应说明其后实际新增了什么；不得把M6/M7/M8或重新绘制旧数据改写成这周新完成的实验。原表写明主责方向＋共享协作＋动态探索，4–8小时是当时正常教学周计划，不是本周可用时间已确认。
 - F24 [ORIGINAL_SUPPORT_REQUEST_NOT_APPROVAL; N05,N02] 原表提出约25000元分阶段支持需求，主要用于操作硬件、传感、耗材、加工和场景搭建；优先使用现有打印/服务器，本次未计划买新打印机，25000元不含机械臂购置。这不是获批或已花金额；当前普通支持按修订章程执行，较高需求另走专项，低资源研究基线不应依赖整笔申请获批。
+
+O04 = latest coordinator clarification: broad transfer scope and small initial teammate ownership while the lead continues technical work. No self-reported contribution percentage is promoted to a verified/public author allocation.
+
+- F25 [COORDINATOR_SCOPE_CLARIFICATION; O04] 迁移可涉及感知/表征、策略/技能、规划/任务知识、记忆/经验、验证/恢复、传感配置和本体适配等；这不是封闭清单。AURA不以某个验证器、M8、布局变化示例或单一迁移轴定义全部研究范围，成员也可从其他操作智能问题开始。
+- F26 [COORDINATOR_TEAM_WORKING_PREFERENCE; O04] 负责人继续承担核心研究、实现、实验与末端等技术工作；其他成员先按兴趣、基础和本周时间认领一个小而完整的成果，再逐步增加独立责任。历史贡献与未来分工分别据实记录，不预设平均贡献、固定作者比例，也不把尚未执行的认领写成成果。

@@ -70,7 +70,7 @@ def check(root: Path) -> dict:
     tasks = registry['tasks']
     require(len(tasks) == 5 and len({t['id'] for t in tasks}) == 5, 'Exactly five distinct task IDs required')
     require(registry['version'] == manifest['version'], 'Registry version mismatch')
-    require({s for f in facts for s in f['sources']} <= source_ids | notice_ids | {'O01', 'O02', 'O03', 'P01'}, 'Unknown fact source ID')
+    require({s for f in facts for s in f['sources']} <= source_ids | notice_ids | {'O01', 'O02', 'O03', 'O04', 'P01'}, 'Unknown fact source ID')
     contract = (root / 'AI_CONTRACT.md').read_text(encoding='utf-8')
     contract_body = contract.split('## 1. 启动时先核对', 1)[1].replace('\n## ', '\n### ')
     for task in tasks:
@@ -84,7 +84,7 @@ def check(root: Path) -> dict:
             require(fact['text'] in packet, f"Fact drift: {task['id']} / {fact['id']}")
         for heading in ['最小交付', '建议顺序', '如何判断完成', '未知输入与边界', '交付记录骨架']:
             require(heading in packet, f"Missing task section: {task['id']} / {heading}")
-        for field in ['minimum', 'unknowns']:
+        for field in ['minimum', 'steps', 'acceptance', 'unknowns']:
             for item in task[field]:
                 require(item in packet, f"Task content drift: {task['id']} / {field}")
         require(set(task['sources']) <= source_ids, f"Unknown task sources: {task['id']}")

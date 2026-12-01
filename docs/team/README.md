@@ -2,7 +2,7 @@
 
 [Week 01 member entry / 首周成员入口](sprints/2026-12-02/START_HERE.zh-CN.md) · [English package overview](sprints/2026-12-02/README.md).
 
-The current v1.1 package is a shared on-ramp with member-owned exploration, not fixed newcomer jobs. Members confirm their own question, time and dependencies. Each stage produces a portable MEMBER_STATE with concrete next options and a next action. Existing runtime/arm work remains separately scoped.
+The current member package is a shared on-ramp with member-owned exploration, not fixed newcomer jobs. Members confirm their own question, time and dependencies. Each stage produces a portable MEMBER_STATE with concrete next options and a next action. Existing runtime/arm work remains separately scoped.
 
 ## Save notes and submit work
 
@@ -25,3 +25,5 @@ Use the [research loop](sprints/2026-12-02/CONTINUE_RESEARCH.zh-CN.md) and [pers
 ## Review and competition
 
 [Confirmed review requirements and first competition target](sprints/2026-12-02/notices/REVIEW_AND_COMPETITION.zh-CN.md). Zero Point written submission is due Dec 14, 23:59 Asia/Shanghai; Challenge Cup unit/deadline is pending.
+
+Initial engineering entries are menus of possible work. Each teammate selects one bounded first deliverable; the lead continues technical research and system work. Transfer scope spans multiple capabilities and does not require everyone to build a verifier.
