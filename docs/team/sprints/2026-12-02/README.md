@@ -1,36 +1,23 @@
-# AURA week 01 handoff
+# AURA member-owned research handoff
 
-Package `AURA-W01-20261202`, version `1.0.0`, prepared 2026-12-02 in Asia/Shanghai.
+Package `AURA-W01-20261202`, version `1.1.0`, prepared 2026-12-02 in Asia/Shanghai.
 
-[Chinese member entry](START_HERE.zh-CN.md) · [Sources and boundaries](SOURCES.md) · [AI contract](AI_CONTRACT.md) · [Machine-readable tasks](task_registry.json).
+[Chinese member entry](START_HERE.zh-CN.md) · [From-zero project primer](AURA_FROM_ZERO.zh-CN.md) · [Research continuation](CONTINUE_RESEARCH.zh-CN.md) · [Task registry](task_registry.json).
 
-This is a proposed first-week task package requested by the coordinator. It is not a report of completed member work, a model evaluation, or authorization to change shared runtime resources. Owner acceptance, workload and hardware remain pending. The operator-reported M9 pause must be reconciled with current resource status before native work; old repository resume text alone is insufficient.
+Version 1.1 replaces the two fixed newcomer assignments with open exploration entries. 宁文豪's expressed interests are perception and adaptive learning; tactile sensing is a candidate suggested by the coordinator. Both newcomers may choose other interests. This is a proposed starting structure, not accepted assignments or a new experiment authorization.
 
-## Intended use
+Each self-contained member packet now embeds project reasoning, a beginner on-ramp, scope/evidence limits and a continuation procedure. The AI helps select a small question, explain one mechanism, and leave a persistent personal research state with concrete next options and a next 20-minute action. The member selects the direction. No access to the coordinator's private chat/account is presumed.
 
-Members select one task, upload/paste its self-contained Markdown packet to their AI, and check its first-response readback. Each packet embeds the same versioned facts and collaboration rules. The evidence packet also embeds a 120-row reduced CSV for laptop-only analysis. Original repository snapshots and exact identities are bundled for checking; no third-party paper content is silently claimed to be supplied.
+M8 reanalysis is optional. Its separate story-first primer explains the physical question, compared systems, outcome definition, data units and limits before showing any CSV. Source data remains retained and unchanged. The historical filenames routes/evidence are kept as stable links, but the current task IDs are EXPLORE-NING and EXPLORE-OPEN.
 
-No provider-specific system message, plugin, paid API, GPU or GitHub access is needed to read the packet. Actual literature access and code execution remain capability-dependent. An AI without browsing must identify unread sources; an AI without execution must identify commands as unexecuted.
+## Proposed rhythm
 
-## Proposed dates
+Dec 5: a brief progress exchange. Dec 8: the first agreed small artifact and explanation. Dec 9–14: integration and inspection preparation. Dec 15 is the coordinator-reported inspection; the official rubric is not supplied. Reading/mechanism notes can be valid first-stage outputs; they are not mislabeled as new experiments.
 
-| Checkpoint | Proposed output |
-|---|---|
-| Dec 2–3 | Members confirm task/time/equipment; first small artifact or precise blocker |
-| Dec 5 | Brief progress exchange; reduce scope where dependencies block work |
-| Dec 8 | Minimum deliverables and member explanations |
-| Dec 9–12 | Integration, evidence checking and inspection materials |
-| Dec 13–14 | Rehearse and verify claims against artifacts |
-| Dec 15 | Coordinator-reported midterm inspection; official format/rubric not supplied |
+Subsequent weeks follow the member's question and actual evidence. The AI proposes feasible next options and a next-week question/output, the member chooses, and the updated MEMBER_STATE travels across sessions/models. No daily form filling or mandatory slides. Larger monthly aims follow the selected direction and constraints rather than requiring every member to implement the current verifier.
 
-The following month can target one selected sensing/verification mechanism under a controlled protocol and a reliable arm skill interface. This remains a planning direction, not a newly approved experiment family. Frontier Watch supplies candidates; task owners inspect sources and evidence before adopting them.
+## Integrity and versions
 
-## Updating the package
+Run `python tools/check_package.py` after extracting the ZIP; Python 3.9+ standard library only. It checks hashes, source identities, packet consistency, continuation fields, stable aliases, reduced data and local links. It does not validate an AI's behavior, a model or a robot. ZIP filename v1 denotes the major version; MANIFEST.json records exact version 1.1.0. Old package bytes remain accessible at the prior Git commit.
 
-The JSON registries carry task IDs, plan status and source facts. When any task scope, source snapshot, deadline or operational state changes, update the registries, affected prose and all self-contained packets together, increment the package version, regenerate hashes and ZIP, and retain the previous published version. Do not silently change a frozen evidence snapshot or treat a newer prose date as a completed runtime check. Check first for later coordinator/resource-owner instructions.
-
-## Local integrity check
-
-After extracting the ZIP, run `python tools/check_package.py` (or `python3` for systems where that is the Python 3 command). Python 3.9+ and the standard library suffice. It checks file identities, upstream Git blob identities, packet/task consistency, the reduced CSV against the original, and local Markdown links. It does not run a simulator, inspect a robot, judge literature truth or prove an AI will follow instructions.
-
-Member analysis code is intentionally not pre-completed: the task is to write/run/explain it, using these real inputs. Integrity checking the input is a separate operation from reproducing the analysis.
+When updating, change facts/task registries and all affected member packets together, bump the version, regenerate identities/ZIP and keep history. This package does not include third-party paper full texts or claim native execution. The reported runtime pause and existing scientific scope remain in force until appropriately reconciled by their actual owners.

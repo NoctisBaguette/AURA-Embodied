@@ -46,7 +46,7 @@ def check(root: Path) -> dict:
     tasks = registry['tasks']
     require(len(tasks) == 5 and len({t['id'] for t in tasks}) == 5, 'Exactly five distinct task IDs required')
     require(registry['version'] == manifest['version'], 'Registry version mismatch')
-    require({s for f in facts for s in f['sources']} <= source_ids | {'O01', 'P01'}, 'Unknown fact source ID')
+    require({s for f in facts for s in f['sources']} <= source_ids | {'O01', 'O02', 'P01'}, 'Unknown fact source ID')
     contract = (root / 'AI_CONTRACT.md').read_text(encoding='utf-8')
     contract_body = contract.split('## 1. 启动时先核对', 1)[1].replace('\n## ', '\n### ')
     for task in tasks:
@@ -61,6 +61,20 @@ def check(root: Path) -> dict:
         for heading in ['最小交付', '建议顺序', '如何判断完成', '未知输入与边界', '交付记录骨架']:
             require(heading in packet, f"Missing task section: {task['id']} / {heading}")
         require(set(task['sources']) <= source_ids, f"Unknown task sources: {task['id']}")
+        require(task.get('continuation_required') is True, f"No continuation requirement: {task['id']}")
+        require('next_20_min_action' in packet and 'next_options_with_inputs_effort_and_small_output' in packet,
+                f"Nonportable continuation state: {task['id']}")
+        for guide in ['AURA_FROM_ZERO.zh-CN.md', 'CONTINUE_RESEARCH.zh-CN.md']:
+            guide_body = (root / guide).read_text(encoding='utf-8').split('\n', 1)[1].replace('## ', '### ')
+            require(guide_body in packet, f"Missing beginner/continuation guide: {task['id']} / {guide}")
+
+    open_entries = [t for t in tasks if t.get('member_choice_required')]
+    require({t['id'] for t in open_entries} == {'AURA-W01-EXPLORE-NING', 'AURA-W01-EXPLORE-OPEN'},
+            'Newcomer exploration choice missing')
+    require({t['previous_task_id'] for t in open_entries} == {'AURA-W01-ROUTES', 'AURA-W01-EVIDENCE'},
+            'Stable task alias missing')
+    require('optional/M8_FROM_ZERO.zh-CN.md' in (root / 'START_HERE.zh-CN.md').read_text(encoding='utf-8'),
+            'Optional M8 route missing')
 
     pairs = list(csv.DictReader(io.StringIO((root / 'sources/m8_pairs.csv').read_text(encoding='utf-8'))))
     subset_bytes = (root / 'sources/m8_pairs_subset.csv').read_bytes()
@@ -72,7 +86,7 @@ def check(root: Path) -> dict:
     require(len({r['point_id'] for r in pairs}) == 6, 'Condition count')
     require(len({(r['seed'], r['point_id']) for r in pairs}) == 120, 'Duplicate/missing pair keys')
     require(reduced == [{key: row[key] for key in fields} for row in pairs], 'Reduced CSV differs from original')
-    packet = (root / 'packets/evidence.zh-CN.md').read_text(encoding='utf-8')
+    packet = (root / 'optional/M8_FROM_ZERO.zh-CN.md').read_text(encoding='utf-8')
     embedded = re.search(r'```csv\n(.*?)```', packet, re.S)
     require(embedded is not None and embedded.group(1).encode('utf-8') == subset_bytes, 'Embedded data drift')
     cells = list(csv.DictReader(io.StringIO((root / 'sources/m8_cells.csv').read_text(encoding='utf-8'))))

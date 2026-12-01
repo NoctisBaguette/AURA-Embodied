@@ -2,7 +2,7 @@
 
 [Week 01 member entry / 首周成员入口](sprints/2026-12-02/START_HERE.zh-CN.md) · [English package overview](sprints/2026-12-02/README.md).
 
-The current package is a proposed sprint, not a record of accepted assignments or completed experiments. Members confirm time, scope and dependencies with the coordinator.
+The current v1.1 package is a shared on-ramp with member-owned exploration, not fixed newcomer jobs. Members confirm their own question, time and dependencies. Each stage produces a portable MEMBER_STATE with concrete next options and a next action. Existing runtime/arm work remains separately scoped.
 
 ## Save notes and submit work
 
@@ -17,3 +17,7 @@ Team-facing entry and AI packets are in Chinese. Shared research planning and te
 The older detailed Chinese onboarding guide remains available in [PR #2](https://github.com/NoctisBaguette/AURA-Embodied/pull/2); this package adds a focused current entry without merging that historical branch or the experiment branch.
 
 Official GitHub reference: [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow). UI labels may change; these steps describe the workflow rather than assuming a particular account's permissions are already configured.
+
+## Continuing personal research
+
+Use the [research loop](sprints/2026-12-02/CONTINUE_RESEARCH.zh-CN.md) and [personal state template](sprints/2026-12-02/templates/MEMBER_STATE.md). A completed small stage leads to a member-selected next question; it does not end a research direction or require the coordinator to invent every next task.

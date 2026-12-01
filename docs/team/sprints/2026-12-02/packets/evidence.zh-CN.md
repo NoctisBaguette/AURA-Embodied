@@ -1,259 +1,251 @@
-# AURA首周AI任务包：M8结果分析复现与失败理解
+# AURA个人AI入口：个人探索入口：选方向、理解机制、继续推进
 
-包ID：AURA-W01-20261202 · 版本：1.0.0 · 日期：2026-12-02 · 时区：Asia/Shanghai。
-唯一任务ID：**AURA-W01-EVIDENCE** · 拟定负责人：**低年级成员B（待认领）**。
-状态：**PROPOSED_NOT_YET_ACCEPTED**。拟定12-05交流、12-08交付；需成员确认时间与范围。不是运行结果或永久分工。
+包ID：AURA-W01-20261202 · 版本：1.1.0 · 日期：2026-12-02 · 时区：Asia/Shanghai。
+个人入口/任务ID：**AURA-W01-EXPLORE-OPEN** · 成员：**另一位成员（姓名/兴趣待确认，方向自选）**。
+状态：PROPOSED_NOT_YET_ACCEPTED。拟定12-05交流、12-08展示第一项小成果；工作量和方向由成员确认，不是已完成结果。
 
-> 给成员：下载或复制本文件全文到自己的AI，然后写“我认领AURA-W01-EVIDENCE。请先核对任务、输入与未知点，再带我开始。”不需要把全部项目历史交给AI。AI不能读链接时仍可用本页事实与任务启动；需要原文的位置应说明缺失。不要只上传截图或目录链接。
+给成员：把本文件全文交给自己的AI。开放探索可以说“请先帮助我理解项目，再按我的兴趣开始；每次结束更新个人研究状态和下一步”。已有研究状态也一起上传。旧routes/evidence文件名仅为保持链接可用；实际范围以本页v1.1.0为准。
 
-> 给AI：这是接收成员交给你的任务上下文。请按下面协作约定工作，先做启动核对，不先生成虚构完成报告。
+## 本次入口
 
-## 本次任务
-
-研究问题：**我们现有的CSV是否支持M8的具体结论？验证与恢复分别改变了什么，哪些情况仍会失败？**
+问题：**我想理解操作智能的哪一部分，怎样从一个具体问题开始而不依赖负责人完整聊天背景？**
 
 ### 最小交付
 
-1. 用自己的Python脚本读取保留CSV，按system与condition重算分母、成功数及成功率；标准库csv即可，不需要GPU。
-2. 按(seed, point_id)匹配分析恢复、无必要干预与最终退化；列出5个V2仍失败的scene-condition。
-3. 输出一张条件比较表、一张图（或清晰的表），并解释为什么不能把360条episode当360个独立场景。
-4. 结合S02给出失败分析与局限，区分日志直接观察与推测根因；写出运行命令与实际输出。
+1. 从项目导读建立基本理解，选择一个自己感兴趣的问题；表外方向也可以提出。
+2. 先读懂一个实际方法或例子，留下自己的说明、来源和不懂之处；不强制读三类模型。
+3. 按基础选择一项小成果：解释图、短比较、代码阅读或有条件的本地检查；不强制M8复算。
+4. 保存个人研究状态与可接续的下一步；交流时直接用自己的材料讲解。
 
 ### 建议顺序
 
-1. 先识别CSV表头、行数和True/False解析；不能用bool("False")或用Python eval解析数据。
-2. 先重算一个condition，再扩到全部条件；任务不要求先装仿真器。
-3. 匹配三个系统的同一seed/condition，分别检查成功、失败恢复、不必要干预和最终退化。
-4. 保留自己实际执行的代码与输出，用5分钟解释一条成功恢复和一条失败记录。
+1. AI先用具体操作例子解释AURA，再问兴趣、基础和时间；如果没有偏好，提供两个浅显例子供选择。
+2. 把大方向缩成一个问题，先理解一个输入输出例子；只补所需概念。
+3. 成员想了解既有实验时可选M8导读，想研究其他方向时直接从所选问题的一手材料开始。
+4. 小阶段结束给出后续候选，记录自己的选择与下一项20分钟行动。
 
 ### 如何判断完成
 
-1. 实际脚本从输入重新计算，而不是把F02常数写成输出；保留代码、命令、输入hash与输出。
-2. 能重算70/120、70/120、115/120，以及45/50恢复，并保留五个失败与20个共同scene的限制。
-3. 用准确措辞“保留M8 CSV的分析复现”；不声称新仿真、新感知评测、原生运行或完整独立审计。
+1. 能用自己的话说明所选问题和一种方法，或解释一个实际检查；不会以AI生成长文代替理解。
+2. 有来源、实际材料和明确的未知点；没有编造认领、运行或创新结论。
+3. 个人状态足以让本人的AI或另一个AI接续；下一步具有输入、开始方式和小成果。
 
 ### 未知输入与边界
 
-1. 本人成员姓名、Python基础和可用时间
-2. 本地Python可用性
-3. 是否取得完整源CSV；本包有可离线使用的精简列副本
+1. 成员姓名与当前兴趣
+2. 相关基础、本周时间与设备
+3. 已经有的个人材料和可访问来源
 
-先完成分析理解。传感器新实验、阈值搜索和新种子不是本任务；可选下一步仅设计离线sensor packet检查。
+这是自主探索入口，不是M8作业；任何既有实验分析都只是可选方向。无需知道负责人私有聊天内容才可开始。
 
-第一项20分钟行动：从内嵌CSV复制一个文件，用csv.DictReader打印表头、行数及第一条seed/condition，不提前编造统计结果。
+第一项20分钟行动：选一个日常操作现象，写下自己好奇的问题；由AI帮助找一个能实际阅读的方法例子。
 
-## 可直接使用的项目事实
+## 先理解项目
 
-以下是包作者从已检查的仓库和协调人上下文整理的事实，不表示接收AI已读原始来源。
+
+### 1. 我们到底在研究什么
+
+想象你让机械臂“把桌上的杯子放进箱子”。手臂可以完整执行预设动作，但杯子可能根本没被拿起、途中滑落、放错位置，或被别的物体挡住。于是“机器人动完了”和“事情做成了”是两个问题。
+
+AURA关心的是：机器人怎样知道现在的物理情况、选择操作、检查实际结果、处理失败，并把经验用到下一次或新的情况。抓取只是入口，还包括放置、插入、开合、整理、倾倒与工具操作。对象、任务、环境、机械臂或夹具变化后，哪些能力还能用，是长期问题。
+
+### 2. 各种名词先放回一个具体例子
+
+| 问题 | 可以涉及的能力 | 一种可观察的输出 |
+|---|---|---|
+| 杯子在哪里、现在被抓住了吗？ | 感知、状态估计；可能结合视觉、深度、触觉和关节信息 | 估计位置/接触状态及不确定性 |
+| 下一步做什么，能不能做到？ | 推理、规划、可行性判断 | 选择技能、目标或候选动作 |
+| 怎样让机器人动起来？ | 控制器、技能策略、VLA等 | 当前机械臂能理解的动作命令 |
+| 杯子真的放稳了吗？ | 结果验证、时序判断 | 证据支持的成功/失败/未知 |
+| 没做好时该怎样处理？ | 再观察、局部修正、恢复、重规划 | 一个有适用条件的下一动作 |
+| 下次怎样少犯同样错误？ | 记忆、适配、学习 | 经过测量确认有用的经验或能力变化 |
+
+这些是能力问题，不是规定必须搭六个独立模块。VLM、VLA、世界模型和传统方法可以重叠、组合，也可以作为不同实现比较。模型名字不能替代“输入什么、输出什么、物理上怎样验证”的解释。
+
+### 3. 为什么AURA从这里发展出来
+
+暑期拣选系统是持续开发的物理基础：感知、机械臂、末端与自主操作都有真实问题。AURA把这些问题转成可研究、可比较的操作智能问题，再把合适的结果带回系统验证。它也允许从公开基准或成员的独立兴趣起步。
+
+已有架构笔记经历了从能力清单到闭环、任务状态与物理结果的修正。现阶段选择利用和研究已有模型/方法，是团队资源与问题选择，不表示以后不能训练小模型、微调或挑战当前架构。
+
+上面是依据仓库S01/S08/S09整理的项目导读，不是完整聊天逐字档案。你不需要读完负责人全部聊天才能参与；另一AI也不能假装能读取负责人账号或私有聊天。
+
+### 4. 已做工作怎样理解
+
+M8是一个受控仿真例子：比较固定执行、只观察结果、以及发现失败后允许一次有限恢复。它说明在该实验条件下恢复机制有用，也留下失败边界。它还使用仿真内部真值，不等于机器人已经通过摄像头/触觉理解真实世界。
+
+新成员不需要先复算M8才能选别的题。想了解时看可选M8导读；想研究触觉、感知、自适应学习、VLA或别的方向，可以从自己的问题开始。
+
+### 5. 第一周怎样开始
+
+先用自己的话说一个感兴趣的现象。例如：“夹爪挡住视线时，怎样知道物体开始滑了？”或“换一个物体后，策略要改多少？”这还是问题，不是已经证明的创新点。
+
+第一小步可以只读懂一张方法图、一个输入输出例子，或一段可以解释的代码。之后再把它变成有来源的小笔记、一个机制比较或一次可复查的小检查。我们希望你理解并逐渐独立选择问题，不要求第一周就复现大模型。
+
+
+## 可接续的个人研究方法
+
+
+### 选择权与交流点
+
+方向由成员选择，可随理解加深调整；宁文豪的兴趣摘要不是永久分工。可先探索有趣的内容，不必每篇都立刻证明对AURA有用。约定本周小问题后，保留下一次交流点即可；无需每次额外申请批准或制作PPT。
+
+首次交流时，AI只需确认兴趣/当前问题、相关基础、可用时间与设备。不重复询问本包已知的兴趣，不把触觉自动当作唯一选择。然后帮助成员把“大方向”缩成一个能解释的小问题。
+
+### 按实际进度选择下一步
+
+| 现在在哪里 | 下一步怎样走 | 本阶段可以留下什么 |
+|---|---|---|
+| 不知道选什么、没有基础 | 用一个日常操作例子解释两个感兴趣的方向；选一个小问题 | 问题、为什么好奇、已知/不懂之处 |
+| 找到论文但看不懂 | 从问题、方法图和一个输入输出例子开始；必要时只补当前用到的概念 | 自己能解释的一页机制笔记和具体疑问 |
+| 已理解一种方法 | 对同一个问题找一个替代方法；核对各自输入、假设与失败边界 | 有来源的比较，避免跨不同测试直接排名 |
+| 想做点实际检查 | 先确认能拿到的数据/代码、许可、样本大小和运行条件；选最小可执行部分 | 数据可视化、输入输出检查、小基线或可执行性结果 |
+| 第一次运行完成 | 保留原输出；只改一个因素，或在未用于选择的样本上检查一个失败点 | 明确的前后比较、失败解释与局限 |
+| 没硬件、算力或资料 | 缩到来源分析、公开小样本检查或源码检查；标明尚缺什么 | 有依据的可行性结论和精确阻塞 |
+
+这些是推进选项，不要求每周把整张表走完。文献理解、分析复现、原生复现与新的对照实验分开命名；做了几个演示不自动等于迁移研究。
+
+### 每个小阶段结束，AI必须留下可接续的状态
+
+不以“还有问题吗？”或“建议继续研究”作为唯一收尾。AI结合实际材料提出2–3个下一步，说明各自要回答什么、需要什么输入、预计投入和可留下的小成果；投入是估计，不是保证。成员选择或修改其中一个。
+
+随后用下面的个人状态记录保存：当前问题、已读来源、真正理解了什么、实际做过什么、还没验证什么，以及下一项20分钟行动。若输入不存在，不能编造命令、路径或预期成功日志；把取得输入作为下一步。
+
+正常独立阅读/本地分析不用每一步都等负责人批准。涉及共享GPU、真机、现有冻结实验或团队正式结论时再与对应负责人协调。偏离原方向也可以：记录为什么换题、哪些旧材料仍可用，不偷偷重写旧结果。
+
+### 可复制的个人研究状态
+
+```text
+package_id/version:
+member / personal_entry_id:
+chosen_direction_and_question:
+background_and_time_budget:
+sources_actually_read_with_locations:
+explanation_in_my_own_words:
+actual_work_and_artifact_links:
+result_status_and_evidence_limits:
+unknowns_or_blocker:
+next_options_with_inputs_effort_and_small_output:
+member_selected_next_step_or_not_yet_selected:
+next_20_min_action:
+proposed_next_week_question_and_small_output:
+what_requires_team_coordination:
+updated_at:
+```
+
+成员可将它持续保存在自己的研究笔记中，例如docs/exploration/自己的GitHub用户名/MEMBER_STATE.md。未建立GitHub协作前可先保存在自己的文本文件；不要因此停止研究。公开内容不要放账号秘密或未经许可的资料。
+
+### 换AI也能接续
+
+带上自己的任务包、最新个人研究状态、实际用到的笔记/代码/数据/输出。发送：“先复述我的问题、已完成证据、未知点和下一步；如果缺文件请指出，再继续下一项20分钟行动。”
+
+新AI先核对收到了什么，不能假装继承另一账号的记忆，也不能把上一AI自报完成当新验证。包提供共同起点；个人状态随成员积累，保留成员自己的选择和理解。
+
+
+## 共用事实与边界
+
+以下是包作者整理的仓库/协调人事实。接收AI并未因此读过原文或负责人私有聊天；未知不能靠猜补齐。
 
 - **F01 [PROJECT_DEFINITION; S01]** AURA = Adaptive Unified Robotic Agents. Research direction: adaptive robotic manipulation intelligence / 面向多场景迁移的自主机器人操作智能系统研究。研究对象是操作智能系统；机器人、感知、策略和控制是研究与验证的组成部分。
 - **F02 [REPO_REPORTED_RESULT; S02,S03,S04]** M8记录：Baseline 70/120，passive verification V1 70/120，verification-gated recovery V2 115/120；50个匹配的Baseline失败中45个被恢复；70个Baseline成功结果保持成功且无恢复。
 - **F03 [EVIDENCE_LIMIT; S02,S03,S04]** M8的360条episode来自20个相同场景种子 × 6个条件 × 3个系统，并非360个独立场景。45个恢复结果涉及14个不同场景。使用仿真特权状态、单臂和固定执行器；不证明真实机器人、视觉验证、跨本体迁移或通用学习。
 - **F04 [REPO_REPORTED_STATUS; S05,S06,S07]** 历史M9a文件是相机/渲染/传感器I/O commissioning（工程调试）范围；它们不证明相机中立性验收、sensor verifier或fresh scientific evaluation已经完成。2026-11-12文档允许继续既有commissioning，仍有后续Core验收点。
 - **F05 [OPERATOR_REPORT_NOT_LIVE_INSPECTION; O01]** 协调人提供过共享服务器NVIDIA驱动/用户态库版本不匹配，并明确要求暂停M9。本包未检查服务器，也没有新的实时恢复确认。旧文档中的resume不能单独作为现在运行的依据；共享资源负责人需先核对阻塞与当前运行安排。
-- **F06 [COORDINATOR_CONTEXT; O01]** 团队共5人：Baguette、江乐、谢智言，以及两位其他学院的低年级成员。两位低年级成员的姓名、技能、设备、GitHub账号与本周可投入时间尚未在本包确认。不得补造。
+- **F06 [COORDINATOR_CONTEXT; O01,O02]** 团队共5人：Baguette、江乐、谢智言、宁文豪和另一位低年级成员。宁文豪此前表达过对感知智能、自适应学习的探索兴趣；触觉由协调人提出为可选方向，不是他已认领的固定课题。另一位成员的姓名/兴趣及两人的设备、基础与本周时间尚未确认。
 - **F07 [PROPOSED_PLAN; P01]** 拟定2026-12-02至12-08为第一周，12-05检查进度，12-08交付；12-09至12-14用于整合与准备。成员分工与工作量待认领，不表示大家已经接受安排。时区Asia/Shanghai。
 - **F08 [COORDINATOR_REPORTED_DEADLINE; O01]** 协调人报告中期检查日期为2026-12-15。本包未取得正式通知或零点计划评分细则，不能保证某组产出已满足正式要求。
 - **F09 [SOURCE_AVAILABILITY; S07]** Frontier Watch已有技术路线、接口、部署可行性与评测工作包。它们在原文是候选建议，不是已分配任务、已做实验或新运行授权。
 - **F10 [EVIDENCE_LIMIT; S03,S04]** 本包附带的CSV是保留的M8分析输入。重算CSV属于分析复现，不等于重跑仿真、独立审计全部原始轨迹、复现第三方模型或完成新机器人实验。
+- **F11 [COORDINATOR_PREFERENCE; O02]** 两位新成员可以按自己的兴趣探索，不强制做技术路线表或M8复算；也不要求研究立即进入当前原型。先形成一个自己理解的小问题，再选择合适的小产出。
+- **F12 [PROJECT_CONTEXT; S08,S09]** AURA已有架构把能力与接口当研究对象，不要求固定流水线或每种能力独立成模块。持续开发的拣选系统提供物理问题和验证机会；任务相关物理状态变化、可靠性、经验和迁移都是开放问题。M0–M8不是已完成的正式迁移实验。
 
-## 来源与读取状态
-
-只拿到本文件时，以下URL的状态是“仅见到链接”，不是“已打开”。事实摘要已在上节内嵌。完整ZIP另含仓库快照与hash。
-
-- S02: https://github.com/NoctisBaguette/AURA-Embodied/blob/cd8185dbe36676c1edd90031e13a105795b617d5/docs/research/experiments/AETHER_CL_M8_Results.md
-  包内完整副本：`sources/m8_results.txt`；来源文件Git blob：`ce351f13ea9ad1d402bbca23d65fe0c62604f7ec`。
-- S03: https://github.com/NoctisBaguette/AURA-Embodied/blob/cd8185dbe36676c1edd90031e13a105795b617d5/docs/research/experiments/evidence/AETHER_CL_M8_Paired_Outcomes.csv
-  包内完整副本：`sources/m8_pairs.csv`；来源文件Git blob：`2307630be4fe3211c9c5c83815baccd32a21c270`。
-- S04: https://github.com/NoctisBaguette/AURA-Embodied/blob/cd8185dbe36676c1edd90031e13a105795b617d5/docs/research/experiments/evidence/AETHER_CL_M8_Cell_Outcomes.csv
-  包内完整副本：`sources/m8_cells.csv`；来源文件Git blob：`e0e68c34bc40bd53b19407e4b2c15cc39619ae9c`。
-
-## 必须保留的协作约定
+## 协作约定
 
 ### 1. 启动时先核对
 
-第一次回答先用简短中文给出：包ID与版本、唯一任务ID、用自己的话复述目标、实际收到的输入、缺失信息、第一项20分钟行动。最多集中问3个关键问题；不依赖答案的阅读/离线工作可以继续。没有选定任务时让成员选择一个，不默认承包全部五项。
+先用几句中文复述成员当前的问题和本次入口；说明实际收到的文件，以及能否浏览/读附件/执行代码。开放探索入口先确认兴趣、基础、时间和设备，最多集中问3个关键问题；已知兴趣不重复问，缺答案时仍可做独立导读。不要先甩整份报告或给成员固定一个方向。
 
-文件或网页的状态只能是：已收到全文 / 实际已打开 / 仅见到链接 / 未提供。能访问GitHub不等于已读完整仓库；读了本包摘要不等于读了源论文。声明当前工具能力：可否浏览、读附件、执行代码。不能做到的操作给出成员可执行的步骤，不伪称执行过。
+先用具体操作例子解释项目与当前概念，再选第一项20分钟行动。没有成员的个人状态就从共同起点开始，不假装知道私有聊天史；有状态记录就按实际材料接续。
 
-### 2. 事实、计划与推测
+### 2. 依据事实开展工作
 
-每项关键结论使用这些标签：SOURCE_REPORTED（来源报告）、CODE_INSPECTED（已检查代码）、LOCALLY_RUN（有实际运行记录）、INFERENCE（推断）、PROPOSED（建议）、UNKNOWN（未知）。使用来源ID+具体位置，或实际命令与输出。不要编造论文、页码、DOI、SDK函数、硬件、模型显存、成功率、文件内容或已完成状态。
+链接不等于已读，看到摘要不等于读完论文。给出来源和实际阅读位置，区分来源报告、自己检查/执行的内容、推断与建议。未知写unknown；不要编造论文、页码、SDK、资源数字、运行输出或成员认领状态。
 
-尚未确认的值写unknown并说明怎样查证。候选输入和示例写example/proposed；示例输出不作为实验结果。作者结果、保留CSV分析、单元检查、仿真运行与真机结果分别表述。模型自评和另一模型复述不能代替独立证据。
+没有浏览能力时先用本包上下文说明框架，并请求必要原文；没有执行能力时给出未执行的步骤并帮助成员读取实际输出。不要把AI生成内容当实验或理解证据。候选方法允许重叠，不预设AURA一定优于别人。
 
-### 3. 状态冲突与范围
+### 3. 项目上下文与范围
 
-先区分项目定义、历史源码/结果、当前运行事实和新计划。明确的协调人/实际操作者指令决定本次工作范围；历史论文或旧仓库resume文字不能覆盖较新的操作人暂停。版本日期并不是唯一判断标准，必须核对指令对象与范围。冲突未解决前暂停依赖该冲突的操作，继续独立的阅读/分析。
+两位新成员可以选择AURA相关兴趣，不强制M8复算或三模型排名；初读也不需要立即接入核心原型。共享研究方向不是已经验证的定型架构。已有结果、当前运行状态、新建议和成员选择分别记录。
 
-本包只提出首周分工。不要声称成员已经认领、执行、验收或满足正式中期检查要求。不要从main推断实验代码全部已合并；实验线与main有独立历史。实际运行版本必须在运行时另记，不能用包版本替代代码版本。
+操作人报告的M9暂停不能被旧resume文本覆盖。本包没有检查服务器或授权新运行；共享GPU、环境修改、真机或冻结实验变更需与当前资源负责人协调。普通阅读、笔记和独立本地分析可以继续，不为每一步添加许可流程。不得索取密码或令牌。
 
-普通阅读、笔记与独立本地分析可按任务直接推进；修改共享服务器环境、消耗共享GPU、动真机或扩展冻结实验需要当前资源负责人明确安排。本包不提供此类自动授权。不擅自重启、改驱动、覆盖他人环境/分支或消耗fresh evaluation seeds。不要要求成员向AI提供密码或令牌。
+### 4. 成员理解与继续推进
 
-### 4. 人必须理解
+帮成员用自己的话解释输入、机制、输出、证据和局限；遇到陌生概念只补当前需要的部分，不临时要求补完整机器学习课程。可以写代码和调试，但成员需实际核验关键工作，不能只接收AI的完成报告。
 
-帮成员先理解输入、机制、输出、证据与失败，再逐步实施。可以解释、找源、写代码和调试，但不把AI生成文档当成员已掌握。每个阶段提供一个可自己检查的小问题；完成时成员用实际材料做5分钟讲解。无需为每一步额外请求许可，也不强制制作PPT。
+每个小阶段结束，按照本包“这次做完之后，怎样继续”的规则给出2–3个有输入/投入/小成果的下一步，再更新个人研究状态，记录成员选择与下一项20分钟行动。不得只写“继续深入”；不得替成员认领下一方向。没有选择时如实记录候选与待选择，仍给出可供选择的具体起点。
 
-### 5. 交付与复查
+### 5. 交付与证据
 
-交付包括问题、来源、实际方法、代码/命令（如适用）、实际输出、局限、下一步和执行状态。执行状态只能是NOT_RUN / BLOCKED / PARTIAL / COMPLETED。COMPLETED必须逐条有验收证据；硬件任务若仅有文档不能冒充运行完成。
+保存来源、实际方法/命令、真实输出、失败和未知点，执行状态使用NOT_RUN / BLOCKED / PARTIAL / COMPLETED。文献任务可以完成阅读而未运行模型；工程任务不能用文档替代原生运行。COMPLETED指当前约定的小阶段，不表示整个方向研究结束。
 
-文献分析需列精确版本、阅读位置及作者证据局限，不能只抄摘要。对照使用相同任务、输入条件、预算和独立结果判定，条件不同时不直接排名。排除不适合的方法与失败结果也是可交付成果，但要保留依据。
+技术比较核对任务、输入、数据、预算和测量条件，不跨不同基准直接排名。不把作者结果、示例、CSV重分析、原生仿真与真机混成同一证据。成员展示自己的笔记或输出即可，不强制PPT。
 
-引用固定版本来源时保留其日期与局限；如检索到新版，另记版本差异，不静默替换保留基线。需要新来源但不能访问时请求原文或链接内容，先做不依赖它的工作。
+### 6. 跨AI接续
 
-### 6. 同一份工作跨AI继续
+接收任务包+个人状态+实际材料后，先核对问题、证据、未知点和下一步；缺文件就指出。不得声称读取了负责人账号、完整聊天历史或另一AI的记忆。没有证据支持的已完成宣称不继承。
 
-换AI时带上原任务包、最新进度记录、实际代码/数据/输出。让接收AI先复述当前状态与未验证点；不得把上一AI的“已完成”视为新验证。记录缺失就回到证据，不通过猜测接续。
 
+## 来源与读取状态
+
+本文件已内嵌项目导读、个人方法与事实。以下仅是来源链接，除非实际打开不能声称已读；完整ZIP另有仓库快照。按所选问题阅读，不要求读完所有记录。
+
+- S01: https://github.com/NoctisBaguette/AURA-Embodied/blob/dc0da9daea9c86edf2fa984fce98f3e4b2a6f823/README.md
+- S02: https://github.com/NoctisBaguette/AURA-Embodied/blob/cd8185dbe36676c1edd90031e13a105795b617d5/docs/research/experiments/AETHER_CL_M8_Results.md
+- S03: https://github.com/NoctisBaguette/AURA-Embodied/blob/cd8185dbe36676c1edd90031e13a105795b617d5/docs/research/experiments/evidence/AETHER_CL_M8_Paired_Outcomes.csv
+- S04: https://github.com/NoctisBaguette/AURA-Embodied/blob/cd8185dbe36676c1edd90031e13a105795b617d5/docs/research/experiments/evidence/AETHER_CL_M8_Cell_Outcomes.csv
+- S05: https://github.com/NoctisBaguette/AURA-Embodied/blob/dc0da9daea9c86edf2fa984fce98f3e4b2a6f823/docs/research/coordination/BAGUETTE_Core_Research_Continuity_v0.3.md
+- S06: https://github.com/NoctisBaguette/AURA-Embodied/blob/cd8185dbe36676c1edd90031e13a105795b617d5/docs/research/experiments/AURA_M9a_Camera_IO_Commissioning_v0.1.md
+- S07: https://github.com/NoctisBaguette/AURA-Embodied/blob/dc0da9daea9c86edf2fa984fce98f3e4b2a6f823/docs/research/frontier_watch/2026/2026-11-26-handoff.md
+- S08: https://github.com/NoctisBaguette/AURA-Embodied/blob/dc0da9daea9c86edf2fa984fce98f3e4b2a6f823/docs/research/architecture/aura/AURA_State_Transition_Architecture_v0.2.md
+- S09: https://github.com/NoctisBaguette/AURA-Embodied/blob/dc0da9daea9c86edf2fa984fce98f3e4b2a6f823/docs/research/architecture/aether/AETHER_Architecture_Evolution_v0.1.md
 
 ## 交付记录骨架
 
-```text
-package_id: AURA-W01-20261202
-package_version: 1.0.0
-task_id: AURA-W01-EVIDENCE
-member: unknown_until_confirmed
-status: NOT_RUN
-actual_inputs_read:
-question:
-sources_and_locations:
-method_or_commands_actually_used:
-actual_outputs_and_paths:
-findings_with_evidence:
-limitations_and_failures:
-what_i_can_explain_myself:
-blocker_or_next_small_step:
-```
+使用上面的个人研究状态。保留问题、实际材料、自己理解的解释、结果限制、2–3个下一步候选、自己的选择和下一项20分钟行动。阶段结束不代表方向研究结束。
 
-接收AI的第一条回答请简短给出：包/任务ID、任务复述、实际输入和工具能力、最多3个关键未知点，以及第一项小行动。请指出F05运行暂停、F03证据局限，以及本任务最容易误报的一件事。
+## 自选方向的起点
 
-## 可离线分析的内嵌数据
 
-下方为S03保留全部120条匹配记录的精简列副本。它是已有数据的列投影，不是新实验。将代码块原样另存为`m8_pairs_subset.csv`即可开始；不要复制代码围栏。完整ZIP附原始列CSV和S02说明。其他字段的根因解释需查原文，不从精简列猜测。
+这些是起点，不是分配表。也可以提出表外方向。看公众号或群消息可以发现主题；接下来回到作者论文、官方项目页/仓库，追踪一个问题、方法和证据，不需要先漫无目的地读很多篇。
 
-数据UTF-8 SHA-256：`974f7038bbb6c861760055a96f2e5ae7fa92beea3e163df28c272898d8a1e6ba`。复制时换行可能改变文件hash；数值分析前应与ZIP中的精确文件核对，不能静默忽略内容差异。
+| 可能的兴趣 | 一个可缩小的问题 | 不依赖真机的第一小步 | 之后可以怎样继续 |
+|---|---|---|---|
+| 感知/三维理解 | 遮挡或深度缺失时，哪些物体状态其实无法可靠判断？ | 解释一个方法图和它真正使用的输入 | 同一问题比较两种方法，或检查少量已有图像 |
+| 触觉/视触觉 | 视觉看不到接触面时，触觉能提供什么、仍缺什么？ | 从接触、滑移等一个现象入手，读懂一种传感表示 | 核对公开样本/接口，再选可行的离线可视化或小基线 |
+| 自适应学习 | 换物体/传感器后，方法究竟更新了什么、需要多少新信息？ | 对一个具体方法分清预训练、微调、测试时适配和在线学习 | 用同一变化条件比较适配需求；有资源再做小实验 |
+| VLA/技能策略 | 视觉和指令怎样变成机械臂能执行的动作？ | 追踪一个输入到动作输出的例子 | 查动作归一化、控制频率与机器人适配条件 |
+| 世界模型/预测 | 预测的物理变化怎样影响动作选择？ | 解释一个动作条件预测/规划例子 | 区分预测好看、预测准确与控制真的受益 |
+| 记忆/长程操作 | 旧信息什么时候失效，哪些经验值得保留？ | 用一个多步骤任务写出信息失效反例 | 比较一种状态/记忆机制或设计小对照 |
+| 验证/恢复/评测 | 机器人动完了为什么任务仍失败？ | 阅读可选M8故事导读，不要求立刻复算 | 选择复算CSV、失败分析或别的评测问题 |
 
-```csv
-seed,point_id,eligible,success_baseline,success_v1,success_v2,v2_attempts,v2_recovery_actions,v2_rescue,v2_unnecessary_attempt,v2_final_regression,v2_added_tcp_path_m,v2_recovery_phase
-160,normal,True,True,True,True,0,0,False,False,False,0.0,
-160,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-160,force-probe-1,True,True,True,True,0,0,False,False,False,0.0,
-160,force-probe-2,True,True,True,True,0,0,False,False,False,0.0,
-160,force-probe-3,True,True,True,True,0,0,False,False,False,0.0,
-160,force-probe-4,True,True,True,True,0,0,False,False,False,0.0,
-161,normal,True,True,True,True,0,0,False,False,False,0.0,
-161,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-161,force-probe-1,True,False,False,True,1,152,True,False,False,0.5741779886936877,settle
-161,force-probe-2,True,False,False,True,1,153,True,False,False,0.6258968660171513,settle
-161,force-probe-3,True,False,False,True,1,222,True,False,False,0.9393778968771876,settle
-161,force-probe-4,True,False,False,True,1,227,True,False,False,0.9541720148317325,settle
-162,normal,True,True,True,True,0,0,False,False,False,0.0,
-162,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-162,force-probe-1,True,True,True,True,0,0,False,False,False,0.0,
-162,force-probe-2,True,True,True,True,0,0,False,False,False,0.0,
-162,force-probe-3,True,True,True,True,0,0,False,False,False,0.0,
-162,force-probe-4,True,False,False,True,1,139,True,False,False,0.47455891995092636,settle
-163,normal,True,True,True,True,0,0,False,False,False,0.0,
-163,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-163,force-probe-1,True,True,True,True,0,0,False,False,False,0.0,
-163,force-probe-2,True,True,True,True,0,0,False,False,False,0.0,
-163,force-probe-3,True,True,True,True,0,0,False,False,False,0.0,
-163,force-probe-4,True,True,True,True,0,0,False,False,False,0.0,
-164,normal,True,True,True,True,0,0,False,False,False,0.0,
-164,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-164,force-probe-1,True,True,True,True,0,0,False,False,False,0.0,
-164,force-probe-2,True,True,True,True,0,0,False,False,False,0.0,
-164,force-probe-3,True,True,True,True,0,0,False,False,False,0.0,
-164,force-probe-4,True,True,True,True,0,0,False,False,False,0.0,
-165,normal,True,True,True,True,0,0,False,False,False,0.0,
-165,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-165,force-probe-1,True,False,False,True,1,130,True,False,False,0.4918357802807368,settle
-165,force-probe-2,True,False,False,True,1,127,True,False,False,0.505447691575768,settle
-165,force-probe-3,True,False,False,True,1,156,True,False,False,0.6025821795149382,settle
-165,force-probe-4,True,False,False,True,1,179,True,False,False,0.7156543370403415,settle
-166,normal,True,True,True,True,0,0,False,False,False,0.0,
-166,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-166,force-probe-1,True,False,False,True,1,123,True,False,False,0.4848230839638855,settle
-166,force-probe-2,True,False,False,True,1,126,True,False,False,0.499637759397622,settle
-166,force-probe-3,True,False,False,True,1,146,True,False,False,0.5669451822337223,settle
-166,force-probe-4,True,False,False,True,1,177,True,False,False,0.728818717196586,settle
-167,normal,True,True,True,True,0,0,False,False,False,0.0,
-167,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-167,force-probe-1,True,False,False,True,1,124,True,False,False,0.4918862321689733,settle
-167,force-probe-2,True,False,False,True,1,127,True,False,False,0.5054226434692136,settle
-167,force-probe-3,True,False,False,True,1,136,True,False,False,0.5491730446573941,settle
-167,force-probe-4,True,False,False,True,1,196,True,False,False,0.8095886239257006,settle
-168,normal,True,True,True,True,0,0,False,False,False,0.0,
-168,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-168,force-probe-1,True,False,False,True,1,122,True,False,False,0.48559561883030655,settle
-168,force-probe-2,True,False,False,True,1,127,True,False,False,0.507024971105082,settle
-168,force-probe-3,True,False,False,True,1,143,True,False,False,0.584244749064986,settle
-168,force-probe-4,True,False,False,True,1,173,True,False,False,0.7126599854313705,settle
-169,normal,True,True,True,True,0,0,False,False,False,0.0,
-169,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-169,force-probe-1,True,True,True,True,0,0,False,False,False,0.0,
-169,force-probe-2,True,True,True,True,0,0,False,False,False,0.0,
-169,force-probe-3,True,True,True,True,0,0,False,False,False,0.0,
-169,force-probe-4,True,True,True,True,0,0,False,False,False,0.0,
-170,normal,True,True,True,True,0,0,False,False,False,0.0,
-170,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-170,force-probe-1,True,True,True,True,0,0,False,False,False,0.0,
-170,force-probe-2,True,True,True,True,0,0,False,False,False,0.0,
-170,force-probe-3,True,True,True,True,0,0,False,False,False,0.0,
-170,force-probe-4,True,True,True,True,0,0,False,False,False,0.0,
-171,normal,True,True,True,True,0,0,False,False,False,0.0,
-171,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-171,force-probe-1,True,True,True,True,0,0,False,False,False,0.0,
-171,force-probe-2,True,True,True,True,0,0,False,False,False,0.0,
-171,force-probe-3,True,True,True,True,0,0,False,False,False,0.0,
-171,force-probe-4,True,True,True,True,0,0,False,False,False,0.0,
-172,normal,True,True,True,True,0,0,False,False,False,0.0,
-172,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-172,force-probe-1,True,False,False,True,1,154,True,False,False,0.6323236284447129,settle
-172,force-probe-2,True,False,False,False,1,72,False,False,False,0.25914939714454066,descend
-172,force-probe-3,True,False,False,False,1,80,False,False,False,0.24031244766025028,approach
-172,force-probe-4,True,False,False,False,1,63,False,False,False,0.17290269684870474,approach
-173,normal,True,True,True,True,0,0,False,False,False,0.0,
-173,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-173,force-probe-1,True,False,False,True,1,120,True,False,False,0.47167817071837403,settle
-173,force-probe-2,True,False,False,True,1,138,True,False,False,0.4757858522918047,settle
-173,force-probe-3,True,False,False,True,1,129,True,False,False,0.5171258552671085,settle
-173,force-probe-4,True,False,False,True,1,156,True,False,False,0.6410073954029905,settle
-174,normal,True,True,True,True,0,0,False,False,False,0.0,
-174,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-174,force-probe-1,True,False,False,True,1,151,True,False,False,0.5552345165214537,settle
-174,force-probe-2,True,False,False,True,1,160,True,False,False,0.6084142086852544,settle
-174,force-probe-3,True,False,False,True,1,190,True,False,False,0.7984817897571178,settle
-174,force-probe-4,True,False,False,True,1,209,True,False,False,0.893221124050728,settle
-175,normal,True,True,True,True,0,0,False,False,False,0.0,
-175,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-175,force-probe-1,True,False,False,True,1,131,True,False,False,0.4702657281286261,settle
-175,force-probe-2,True,True,True,True,0,0,False,False,False,0.0,
-175,force-probe-3,True,False,False,True,1,137,True,False,False,0.47151777559283936,settle
-175,force-probe-4,True,True,True,True,0,0,False,False,False,0.0,
-176,normal,True,True,True,True,0,0,False,False,False,0.0,
-176,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-176,force-probe-1,True,False,False,True,1,128,True,False,False,0.5130784284710648,settle
-176,force-probe-2,True,False,False,True,1,136,True,False,False,0.5452575258439452,settle
-176,force-probe-3,True,False,False,True,1,152,True,False,False,0.5744317890809818,settle
-176,force-probe-4,True,False,False,True,1,221,True,False,False,0.8670856153204315,settle
-177,normal,True,True,True,True,0,0,False,False,False,0.0,
-177,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-177,force-probe-1,True,False,False,True,1,126,True,False,False,0.503531249826775,settle
-177,force-probe-2,True,False,False,True,1,134,True,False,False,0.5410979866881227,settle
-177,force-probe-3,True,False,False,True,1,150,True,False,False,0.5700366319776785,settle
-177,force-probe-4,True,False,False,True,1,200,True,False,False,0.8469421933477307,settle
-178,normal,True,True,True,True,0,0,False,False,False,0.0,
-178,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-178,force-probe-1,True,False,False,True,1,177,True,False,False,0.7384255522364649,settle
-178,force-probe-2,True,False,False,True,1,193,True,False,False,0.7910402689369777,settle
-178,force-probe-3,True,False,False,False,1,70,False,False,False,0.2908045612217792,approach
-178,force-probe-4,True,False,False,False,1,66,False,False,False,0.29065205375000647,approach
-179,normal,True,True,True,True,0,0,False,False,False,0.0,
-179,force-easy-v1,True,True,True,True,0,0,False,False,False,0.0,
-179,force-probe-1,True,False,False,True,1,129,True,False,False,0.4659118197000709,settle
-179,force-probe-2,True,True,True,True,0,0,False,False,False,0.0,
-179,force-probe-3,True,False,False,True,1,128,True,False,False,0.46624946868186223,settle
-179,force-probe-4,True,False,False,True,1,125,True,False,False,0.49287068893062946,settle
-```
+### 宁文豪可以怎样试探触觉方向
+
+已知兴趣是感知智能与自适应学习。触觉只是一个可以同时连接两者的候选：比如换一块传感器或接触条件之后，表征/估计是否还有效，需要怎样适配？也可以从视觉感知、自适应方法或其他方向起步。
+
+一个适合第一周的可选问题是：“外部RGB与视触觉图像各自提供什么信息？一种触觉表征如何用于一个下游任务，又有哪些传感器/数据假设？”初读先选择一种方法理解，不要求完成大模型训练、购买传感器或立即使用机械臂。
+
+### 两个已核对的一手学习入口
+
+- **R01 Sparsh**：[作者项目页](https://sparsh-ssl.github.io/)；[官方仓库](https://github.com/facebookresearch/sparsh)。项目研究视触觉的自监督表征与下游任务。先看一张方法图，分清传感输入、编码表示和下游任务；完整论文和运行条件仍需成员实际读取。不能把预训练表征直接等同于一整套机器人策略。
+- **R02 TACTO**：[作者官方仓库](https://github.com/facebookresearch/tacto)。它提供视触觉读数的仿真/渲染接口；README明确说明接触动力学依赖外部物理引擎。仓库已归档，适合读机制/接口，不默认作为本周安装任务，也不把渲染图当真实传感器数据。
+
+上述概述在2026-12-02核对了项目页/README；本包没有复制第三方论文、下载数据或运行模型，也不声称它们是当前最优。不是要求同时读这两项。更多候选从Frontier Watch原文链接或自己的发现进入。
+
+### 读一篇论文的轻量方法
+
+先写“作者想解决什么实际问题”。接着看方法图，用一个输入/输出例子解释它；遇到不懂的术语请AI只解释当前需要的概念。再看评测做了什么、没测什么，以及一个失败条件。最后写自己的问题和可检查的下一步。
+
+已经理解一项后，再找解决同一问题的另一项比较。不会的地方精确写出来，不用为了显得懂而让AI替你填满所有格子。
+
+若主动选择既有实验分析，可再读取包内optional/M8_FROM_ZERO.zh-CN.md；没有这份文件时先请求它，不从M8统计数字反推完整实验。

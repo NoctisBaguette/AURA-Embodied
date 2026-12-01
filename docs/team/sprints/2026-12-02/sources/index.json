@@ -96,5 +96,33 @@
     "bytes": 4755,
     "checked_date": "2026-12-02",
     "evidence_kind": "repository_snapshot_not_new_native_run"
+  },
+  {
+    "id": "S08",
+    "key": "S08",
+    "ref": "dc0da9daea9c86edf2fa984fce98f3e4b2a6f823",
+    "path": "docs/research/architecture/aura/AURA_State_Transition_Architecture_v0.2.md",
+    "filename": "state_transition_architecture.txt",
+    "git_blob_sha": "1c514715672e0708353bc4a78c620726c010c360",
+    "url": "https://github.com/NoctisBaguette/AURA-Embodied/blob/dc0da9daea9c86edf2fa984fce98f3e4b2a6f823/docs/research/architecture/aura/AURA_State_Transition_Architecture_v0.2.md",
+    "local_path": "sources/state_transition_architecture.txt",
+    "sha256": "ed55d6c61f1aa7665c1a081193d81c255ed823cfe70b5fd5277efef4cd4137d4",
+    "bytes": 9419,
+    "checked_date": "2026-12-02",
+    "evidence_kind": "repository_snapshot_not_new_native_run"
+  },
+  {
+    "id": "S09",
+    "key": "S09",
+    "ref": "dc0da9daea9c86edf2fa984fce98f3e4b2a6f823",
+    "path": "docs/research/architecture/aether/AETHER_Architecture_Evolution_v0.1.md",
+    "filename": "architecture_evolution.txt",
+    "git_blob_sha": "eb4f8d04533abe3f819cab08a758a35f1cfde94c",
+    "url": "https://github.com/NoctisBaguette/AURA-Embodied/blob/dc0da9daea9c86edf2fa984fce98f3e4b2a6f823/docs/research/architecture/aether/AETHER_Architecture_Evolution_v0.1.md",
+    "local_path": "sources/architecture_evolution.txt",
+    "sha256": "929fcda4e7831ddb12793b60cfb76bbd1cdac93a9b700e5ed46de186850e5492",
+    "bytes": 5520,
+    "checked_date": "2026-12-02",
+    "evidence_kind": "repository_snapshot_not_new_native_run"
   }
 ]

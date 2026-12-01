@@ -30,3 +30,7 @@ simulation or real-robot evidence.
 
 One small next action, blocker and dependency. Identify what another member
 should rerun or explain during review. No mandatory slides or daily reporting.
+
+## Continuation / 接下来怎样继续
+
+Record 2–3 concrete options with their question, required inputs, planning effort and small output. Record the member’s choice or that it is unselected; give a next 20-minute starting action. Carry the updated MEMBER_STATE into the next AI session.
