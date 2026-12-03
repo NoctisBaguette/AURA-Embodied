@@ -1,5 +1,12 @@
 # AURA Frontier Watch — Trend Ledger
 
+## December 3 — Transfer diagnosis and computation require closed-loop checks
+
+[Report](2026/2026-12-03.md) · [中文](2026/2026-12-03.zh-CN.md). Material refinement of existing transfer/efficiency hypothesis, not an approved architecture. [Robot transfer](https://arxiv.org/abs/2611.41730v1) separates appearance and physics, shows policy-specific correction and one replication-label reversal; visual features miss physical failure. Thus interface compatibility and visual similarity are insufficient, test causal shift axes separately and jointly. [Relate2Act](https://arxiv.org/abs/2612.02433v1) provides policy-native explicit relationship state but rollout progress errors survive high offline accuracy. [CliffStop](https://arxiv.org/abs/2612.02072v1) shows offline reference-action fidelity can select efficient schedules but cannot guarantee success; one further reduction triggered physical protection. Evaluate matched end-to-end time, clean/target outcome, safety and adaptation memory/compute, rather than proxy-only selection. Counterevidence: simple calibration or current-only control matches richer system; schedule saves compute but worsens target reliability. MONITOR/BACKLOG, no new experiment; retain existing freshness question after sensing acceptance.
+
+---
+
+
 ## November 26 — Refine transfer interfaces: geometry, skill coverage and executor cost
 
 [Issue](2026/2026-11-26.md) · [中文](2026/2026-11-26.zh-CN.md). **Material hypothesis refinement, not an architecture decision.** OmniAct (Nov24 v1/Nov25 v2) learns morphology-conditioned joint actions; Screw Attention (Nov24 v1) instead supplies geometry to compact end-effector control, with frozen perception/language and mesh assumptions. MPQ and Keypose/Dense (Nov24 v1) show that even when skill selection or abstraction works, placement/correction or executor mismatch can dominate failures; offline representation error does not establish closed-loop benefit. Thus the prior transfer-interface hypothesis must distinguish representation compatibility, sensing fidelity, library coverage, selection and physical execution. A small geometry-based system may outperform a larger policy, or lose when geometry is unavailable. Measure entire stack, nonprivileged sensing, matched source/target adaptation and controller costs. [OmniAct](https://arxiv.org/abs/2611.33158v2) · [Screw Attention](https://arxiv.org/abs/2611.32797v1) · [MPQ](https://arxiv.org/abs/2611.32858v1) · [Keypose/Dense](https://arxiv.org/abs/2611.32788v1).

@@ -1,5 +1,15 @@
 # AURA Frontier Watch — Current Research Radar
 
+## December 3 — current decision delta
+
+[Report](2026/2026-12-03.md) · [中文](2026/2026-12-03.zh-CN.md) · [Handoff](2026/2026-12-03-handoff.md) · [中文交接](2026/2026-12-03-handoff.zh-CN.md).
+**M9a unchanged:** exact active ref cd8185dbe36676c1edd90031e13a105795b617d5 verified Dec3; Core v0.3/Nov12 commissioning only, no accepted camera-neutrality or nonprivileged verifier in inspected records; live server unverified. No new seeds or arms.
+**New high-signal:** [robot transfer v1](https://arxiv.org/abs/2611.41730v1) policy-specific appearance/physics/frame diagnosis, simulation only; [Relate2Act v1](https://arxiv.org/abs/2612.02433v1) learned object-role/relationship state, progress errors remain; [WASD v1](https://arxiv.org/abs/2612.02446v1) editable imagined future, code soon, real weights adapted; [CliffStop v1](https://arxiv.org/abs/2612.02072v1) 8.7× whole-chunk vs 18.3× denoiser, replay/memory/safety caveats; [UnloadBench v1](https://arxiv.org/abs/2612.02100v1) whole-job logistics outcomes; [GigaEvo v1](https://arxiv.org/abs/2612.02290v1) paired evolutionary skill reuse, prior art. DEEP DIVE, backlog except Relate2Act as existing next-checkpoint design reference. SpeedWAM/LiRA/RoboEscape READ. SenseNova Nov26 scripts new, weights Nov23; WATCH EngineAI. Upstream Nov30 Metric-VLA, RUIBench, Boundary-Aware, RegHarness, RoboUniverse, RoboTrack, CogACT2 independently source-checked; FoveaWAM/M2-WAM inaccessible; remaining upstream-only in report.
+**Decision:** preserve transfer routes and cheap controls. Zero new nominations; existing freshness/invalidation after sensing acceptance, role/relation change design refinement only. Existing WP1–WP4 extended, no assigned work. No new model/code/native execution or Feishu sync. No immediate experiment change.
+
+---
+
+
 ## November 26, 2026 — current decision delta
 
 [Report](2026/2026-11-26.md) · [中文](2026/2026-11-26.zh-CN.md) · [HQ/Core handoff](2026/2026-11-26-handoff.md) · [中文交接](2026/2026-11-26-handoff.zh-CN.md).

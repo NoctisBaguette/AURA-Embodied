@@ -1,5 +1,15 @@
 # AURA 前沿观察：当前研究雷达
 
+## 12月3日 — 当前决策增量
+
+[中文周报](2026/2026-12-03.zh-CN.md) · [English](2026/2026-12-03.md) · [中文交接](2026/2026-12-03-handoff.zh-CN.md) · [Handoff](2026/2026-12-03-handoff.md)。
+**M9a不变：**12月3日核对实际分支cd8185dbe36676c1edd90031e13a105795b617d5；Core v0.3/11月12日只授权调试，所查记录无已验收相机中立性或非特权验证器；实时服务器未查。不增加种子/组。
+**新增重点：**[机器人迁移v1](https://arxiv.org/abs/2611.41730v1)按策略诊断外观/物理/坐标问题，仅仿真；[Relate2Act v1](https://arxiv.org/abs/2612.02433v1)学习物体角色/关系状态，仍有进展错误；[WASD v1](https://arxiv.org/abs/2612.02446v1)可编辑未来，代码即将发布，实体权重已适配；[CliffStop v1](https://arxiv.org/abs/2612.02072v1)完整块8.7倍对去噪18.3倍，重放/显存/安全限制；[UnloadBench v1](https://arxiv.org/abs/2612.02100v1)整任务物流；[GigaEvo v1](https://arxiv.org/abs/2612.02290v1)配对演化复用技能，已有技术。DEEP DIVE，积压，Relate2Act仅既有下一检查点设计参考。SpeedWAM/LiRA/RoboEscape READ。SenseNova 11月26日脚本新增、23日权重；WATCH EngineAI。上游11月30日Metric-VLA、RUIBench、Boundary-Aware、RegHarness、RoboUniverse、RoboTrack、CogACT2一手核查；FoveaWAM/M2-WAM无法访问；其余仅上游见报告。
+**决策：**保留迁移路线和廉价对照。零新增提名；传感验收后既有时效/失效候选，只细化角色/关系变化设计。延伸WP1–WP4，无分工。无新模型/代码/原生执行或飞书同步。当前实验不变。
+
+---
+
+
 ## 2026年11月26日 — 当前研究与决策更新
 
 [中文报告](2026/2026-11-26.zh-CN.md) · [English](2026/2026-11-26.md) · [中文HQ/Core交接](2026/2026-11-26-handoff.zh-CN.md) · [English handoff](2026/2026-11-26-handoff.md)。

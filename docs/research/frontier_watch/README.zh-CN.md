@@ -1,5 +1,10 @@
 # AURA 前沿观察：中文阅读入口与协作规则
 
+**最新双语周报 — 2026年12月3日：** [中文](2026/2026-12-03.zh-CN.md) · [English](2026/2026-12-03.md) · [中文交接](2026/2026-12-03-handoff.zh-CN.md) · [Handoff](2026/2026-12-03-handoff.md)。M9a不变，零新增实验提名。
+
+---
+
+
 **最新双语周报（2026-11-26）：**[中文](2026/2026-11-26.zh-CN.md) · [English](2026/2026-11-26.md) · [中文交接](2026/2026-11-26-handoff.zh-CN.md) · [English handoff](2026/2026-11-26-handoff.md) · [当前雷达](CURRENT.zh-CN.md)。M9a不改，AgenticTask于11月24日撤回。
 
 **上一期中英文前沿观察（2026-11-19）：**[中文完整周报](2026/2026-11-19.zh-CN.md) · [English](2026/2026-11-19.md) · [中文HQ/Core/队友交接](2026/2026-11-19-handoff.zh-CN.md) · [English handoff](2026/2026-11-19-handoff.md) · [当前雷达](CURRENT.zh-CN.md) · [English radar](CURRENT.md)。06-01 M9a 仍只按已批准的 commissioning 范围推进；新增模型与迁移研究不构成新实验许可。
