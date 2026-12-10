@@ -1,5 +1,13 @@
 # AURA Frontier Watch — Current Research Radar
 
+## December 10 — current decision delta
+
+[Report](2026/2026-12-10.md) · [中文](2026/2026-12-10.zh-CN.md) · [Handoff](2026/2026-12-10-handoff.md) · [中文交接](2026/2026-12-10-handoff.zh-CN.md).
+**M9a unchanged:** Dec10 active ref cd8185dbe36676c1edd90031e13a105795b617d5, Core v0.3/Nov12 commissioning only. No accepted camera neutrality/verifier in inspected records; live server unverified.
+**New:** VM-VLA camera transfer (single RGB inference, multiview training); WrenchVLA improves force tasks but may degrade pose tasks; GRACE-VLA adaptive horizon/denoising v2; PIVOT iterative real post-training with substantial labeled/correction data; RoboAct-WorldVLA latent candidate scoring; ManiGuard v2 path safety independent of task success. DEEP DIVE / BACKLOG. FAR-1 READ/WATCH, perception report not open manipulation model. Upstream rechecks and **Fast-RUA Dec9 evaluation-mode correction 351192a**, EmbodiVerse card **98 L1 tasks**, DynaHarness primary lookback in report. Zero newly nominated experiments; existing freshness candidate after sensing gate. No urgent trigger, no new run, no assigned work or Feishu sync. Extend existing WP1–WP4.
+
+---
+
 ## December 3 — current decision delta
 
 [Report](2026/2026-12-03.md) · [中文](2026/2026-12-03.zh-CN.md) · [Handoff](2026/2026-12-03-handoff.md) · [中文交接](2026/2026-12-03-handoff.zh-CN.md).

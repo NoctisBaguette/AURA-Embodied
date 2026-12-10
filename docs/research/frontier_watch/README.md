@@ -1,5 +1,9 @@
 # AURA-Embodied Frontier Watch
 
+**Newest bilingual watch — December 10:** [English](2026/2026-12-10.md) · [中文](2026/2026-12-10.zh-CN.md) · [Handoff](2026/2026-12-10-handoff.md) · [中文交接](2026/2026-12-10-handoff.zh-CN.md). No M9a change; zero new nominations.
+
+---
+
 **Newest bilingual watch — December 3, 2026:** [English](2026/2026-12-03.md) · [中文](2026/2026-12-03.zh-CN.md) · [Handoff](2026/2026-12-03-handoff.md) · [中文交接](2026/2026-12-03-handoff.zh-CN.md). M9a unchanged; zero new experiment nominations.
 
 ---
