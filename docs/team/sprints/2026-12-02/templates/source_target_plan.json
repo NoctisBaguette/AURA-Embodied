@@ -1,0 +1,32 @@
+{
+  "status": "PROPOSED_NOT_RUN",
+  "question": null,
+  "mechanism_under_study": null,
+  "source_conditions": [],
+  "target_conditions": [],
+  "single_change_axis": null,
+  "frozen_components": [],
+  "permitted_adapters_and_calibration": [],
+  "development_data_and_selection": null,
+  "held_out_target_evaluation": null,
+  "adaptation_budget": {
+    "data": null,
+    "training_steps": null,
+    "human_changes": null,
+    "time": null
+  },
+  "baselines": [],
+  "independent_outcome_definition": null,
+  "action_and_intervention_budgets": null,
+  "metrics": [
+    "source performance",
+    "target performance",
+    "adaptation cost",
+    "failure and unnecessary intervention",
+    "latency/resource cost"
+  ],
+  "independent_scene_count": null,
+  "actual_resource_feasibility": null,
+  "evidence_scope_and_privileged_inputs": null,
+  "what_result_would_refute_the_hypothesis": null
+}

@@ -1,0 +1,247 @@
+{
+  "package_id": "AURA-W01-20261202",
+  "version": "1.4.0",
+  "plan_status": "PROPOSED_PENDING_MEMBER_ACCEPTANCE",
+  "member_exploration_policy": "member_owned_interest_no_mandatory_m8_or_model_comparison",
+  "tasks": [
+    {
+      "id": "AURA-W01-LEAD",
+      "slug": "lead",
+      "owner": "Baguette",
+      "title": "研究主线、核心实验与末端推进",
+      "question": "怎样在继续核心研究、实验和末端迭代的同时，让成员各自认领并完成一个适合本周的小成果？",
+      "minimum": [
+        "对照已提供的原申请表及后续确认/调整记录，按官方模板准备1页简介、建议3–5页报告与选定证据，12-14 23:59前合PDF提交。",
+        "维护一页事实/结果/未完成项清单，把M8已有证据与本周新增证据分开。",
+        "继续自己当前的核心研究/实现/实验及末端迭代，选定本周可核查技术节点；材料统筹与任务协调同时推进。",
+        "12-08组织简短交叉讲解，保留材料链接和共同约定的下一步。",
+        "阶段结束也保存个人研究状态：证据、未解决点、下一步候选与下一项20分钟行动。",
+        "尽早与导师/申报单位确认第45届挑战杯路线、实际初审截止、作品类别和专场；不把12-20当通用截止。"
+      ],
+      "steps": [
+        "先完成团队时间/设备和检查通知的信息收集；没有信息的条目写unknown。",
+        "为每个任务确认一个最小成果，检查是否依赖服务器、真机或其他人的输入。",
+        "核对本周证据是否支持准备写进汇报的具体句子；有冲突先找原记录。"
+      ],
+      "acceptance": [
+        "所有任务都有明确状态、负责人确认情况与材料位置；不提前写已完成。",
+        "每项汇报结论能定位到来源或实际运行记录；保留失败与局限。",
+        "末端节点有可检查的图、模型、计算或实物记录，不能仅用概念描述代替。",
+        "后续工作有可接续的具体输入与小步骤，涉及共享资源时说明负责人依赖。"
+      ],
+      "unknowns": [
+        "项目编号、实际入选日期及评议后有无确认/调整目标；原申请题名、阶段计划与前期基础已取得",
+        "挑战杯申报单位、实际截止与类别/专场",
+        "实际经费与可公开证据范围"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "limits": "本任务不要求重新设计完整AURA架构，也不把一周内完成全部末端、模型和真机系统作为默认目标。",
+      "first_action": "先把五个任务、现有证据和未知依赖排成一页，向实际成员收集时间/设备。",
+      "status": "PROPOSED_NOT_YET_ACCEPTED",
+      "version": "1.4.0",
+      "planned_start": "2026-12-02",
+      "proposed_check_in": "2026-12-05",
+      "proposed_delivery": "2026-12-08",
+      "timezone": "Asia/Shanghai",
+      "actual_result_status": "NOT_RUN",
+      "ai_packet": "packets/lead.zh-CN.md",
+      "continuation_required": true,
+      "member_choice_required": false
+    },
+    {
+      "id": "AURA-W01-RUNTIME",
+      "slug": "runtime",
+      "owner": "江乐（拟定）",
+      "title": "既有实验运行状态与M9a相机接口",
+      "question": "当前共享环境是否支持继续既有commissioning？实际相机I/O是否符合已定义的证据接口？",
+      "minimum": [
+        "结合当前工作与可用时间，确认本周认领的一个子项，例如环境阻塞诊断、既有数据分析、接口源码说明或既定commissioning中的一个环节。",
+        "留下一个实际可复查的小产物，写明使用的代码/输入、实际做了什么、结果或阻塞；只有文档检查就按文档检查表述。",
+        "能解释这个子项与系统的关系，并在个人状态中保存下一步；不要求本周完成全部相机/模型/环境任务。"
+      ],
+      "steps": [
+        "先根据现有进度与本周时间选定一个小范围；可独立的离线阅读/分析直接继续。",
+        "若该子项需要共享资源，先核对操作人暂停、当前阻塞和负责人安排，保持原冻结实验范围。",
+        "完成所选部分，保留真实产物，解释方法/限制并提出后续候选。"
+      ],
+      "acceptance": [
+        "一项已约定的小任务有可定位产物、准确状态和本人可解释的结论；未知、失败或阻塞不虚构为通过。",
+        "没有把代码检查、环境诊断、camera capture、模型评测或传感器验证器混为同一种结果。",
+        "共享运行遵守既有冻结范围，个人状态保留下一项小行动及资源依赖。"
+      ],
+      "unknowns": [
+        "当前驱动/渲染状态与共享GPU安排",
+        "实际运行目录、环境与最新日志",
+        "负责人确认的本次运行范围"
+      ],
+      "sources": [
+        "S05",
+        "S06",
+        "S02"
+      ],
+      "limits": "不新增VLA/WM/WAM/memory实验，不自动消费fresh evaluation seeds；公开包不包含SSH地址、账号、口令或令牌。",
+      "first_action": "根据自己的现有进展与本周时间，从候选事项中认领一个能留下实际产物的最小子项。",
+      "status": "PROPOSED_NOT_YET_ACCEPTED",
+      "version": "1.4.0",
+      "planned_start": "2026-12-02",
+      "proposed_check_in": "2026-12-05",
+      "proposed_delivery": "2026-12-08",
+      "timezone": "Asia/Shanghai",
+      "actual_result_status": "NOT_RUN",
+      "ai_packet": "packets/runtime.zh-CN.md",
+      "continuation_required": true,
+      "member_choice_required": false
+    },
+    {
+      "id": "AURA-W01-ARM",
+      "slug": "arm",
+      "owner": "谢智言（拟定）",
+      "title": "新机械臂控制与基础操作接口",
+      "question": "如何把一个明确定义的基础操作请求转成可重复、可反馈的机械臂动作？",
+      "minimum": [
+        "确认实际机械臂/接口现状，在坐标与单位说明、一个运动命令、夹具反馈或一个已遇到的问题中认领本周一个小范围。",
+        "留下可复查的接口笔记、源码检查、离线/仿真检查或已安排范围内的真机小功能；实际未运行就明确写出。",
+        "能解释所选部分的输入、反馈和局限，并记录下一步；本周不要求一次打通全部自主操控链。"
+      ],
+      "steps": [
+        "先核对实际型号、官方资料和已有进展，再按本周时间选一个小交付。",
+        "围绕所选范围说明坐标/单位/模式或反馈；型号未知时先查证，不编造SDK命令。",
+        "完成并解释实际产物，保留失败或未知点，给出可接续下一步。"
+      ],
+      "acceptance": [
+        "所选小范围的来源、约定和实际结果足够另一成员复查。",
+        "本人能解释有关输入/反馈、坐标或单位；未测的精度、延迟和成功率保持unknown。",
+        "离线、仿真与真机证据准确区分，个人状态包含后续小行动。"
+      ],
+      "unknowns": [
+        "新机械臂型号、SDK与工具接口",
+        "真机时段与现有操作范围",
+        "已知校准与坐标变换"
+      ],
+      "sources": [
+        "S01",
+        "S06"
+      ],
+      "limits": "一周最小目标是可靠接口与一个基础序列，不承诺完成完整自主拣选；不要从S06的Panda仿真配置猜测新真机型号。",
+      "first_action": "列出现有机械臂已做到什么、自己本周能用多少时间，再选一个具体接口或问题做小交付。",
+      "status": "PROPOSED_NOT_YET_ACCEPTED",
+      "version": "1.4.0",
+      "planned_start": "2026-12-02",
+      "proposed_check_in": "2026-12-05",
+      "proposed_delivery": "2026-12-08",
+      "timezone": "Asia/Shanghai",
+      "actual_result_status": "NOT_RUN",
+      "ai_packet": "packets/arm.zh-CN.md",
+      "continuation_required": true,
+      "member_choice_required": false
+    },
+    {
+      "id": "AURA-W01-EXPLORE-NING",
+      "slug": "routes",
+      "owner": "宁文豪（个人探索入口，方向自选）",
+      "title": "宁文豪：感知/自适应学习等自主探索",
+      "question": "我对哪个操作智能现象好奇，能否读懂一种具体方法，并选择一个适合自己继续推进的小问题？",
+      "minimum": [
+        "先了解AURA和具体操作例子；从自己的兴趣选择本周一个小问题，不强制选择触觉。",
+        "找到一两个一手入口，先深入读懂其中一个；用自己的话说明输入、机制、输出、一个假设或局限。",
+        "留下一个小成果：一页解释/图、有来源的短比较、源码笔记或有条件的离线检查，按自己的基础选择。",
+        "保存个人研究状态，记录实际材料、未知点、下一步候选和下一项20分钟行动；12-08交流拟定小成果。"
+      ],
+      "steps": [
+        "已知你对感知智能、自适应学习有过兴趣；AI简短解释项目，再确认当前最想问什么、基础和本周时间。",
+        "若想试触觉，先看一个触觉方法的输入/表示/下游任务；也可自由选视觉、适配、策略或其他问题。",
+        "只补当前需要的概念，先完成一个自己能解释的小例子；不把大范围综述或模型训练设为默认作业。",
+        "按继续研究规则生成下一步选项，与你选择的方向一起写入个人状态。"
+      ],
+      "acceptance": [
+        "问题是自己认同的，有一项能自己解释的机制或可检查小成果；来源和未理解之处明确。",
+        "成果按实际状态表述；未运行模型不会被写成已复现，候选方向不会被写成永久分工。",
+        "个人状态保留下一步候选、成员选择情况与具体开始方式；换AI能知道怎样接续。"
+      ],
+      "unknowns": [
+        "当前最感兴趣的小问题（触觉仅为候选）",
+        "相关基础、本周时间与设备",
+        "能实际打开的一手来源"
+      ],
+      "sources": [
+        "S01",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "limits": "探索由你选择，不需要先掌握M8或证明题目立即能接入原型。触觉不是已分配课题；来源/数据/设备未知时先解释与查证。",
+      "first_action": "用项目中的一个具体操作例子，选出一个你最想知道“为什么/怎样”的问题，再找一个可实际阅读的一手入口。",
+      "status": "PROPOSED_NOT_YET_ACCEPTED",
+      "version": "1.4.0",
+      "planned_start": "2026-12-02",
+      "proposed_check_in": "2026-12-05",
+      "proposed_delivery": "2026-12-08",
+      "timezone": "Asia/Shanghai",
+      "actual_result_status": "NOT_RUN",
+      "ai_packet": "packets/routes.zh-CN.md",
+      "previous_task_id": "AURA-W01-ROUTES",
+      "continuation_required": true,
+      "member_choice_required": true
+    },
+    {
+      "id": "AURA-W01-EXPLORE-OPEN",
+      "slug": "evidence",
+      "owner": "陈家琪（个人探索入口，方向自选）",
+      "title": "陈家琪：自主选题、理解机制与持续研究",
+      "question": "我想理解操作智能的哪一部分，怎样从一个具体问题开始而不依赖负责人完整聊天背景？",
+      "minimum": [
+        "从项目导读建立基本理解，选择一个自己感兴趣的问题；表外方向也可以提出。",
+        "先读懂一个实际方法或例子，留下自己的说明、来源和不懂之处；不强制读三类模型。",
+        "按基础选择一项小成果：解释图、短比较、代码阅读或有条件的本地检查；不强制M8复算。",
+        "保存个人研究状态与可接续的下一步；交流时直接用自己的材料讲解。"
+      ],
+      "steps": [
+        "AI先用具体操作例子解释AURA，再问兴趣、基础和时间；如果没有偏好，提供两个浅显例子供选择。",
+        "把大方向缩成一个问题，先理解一个输入输出例子；只补所需概念。",
+        "成员想了解既有实验时可选M8导读，想研究其他方向时直接从所选问题的一手材料开始。",
+        "小阶段结束给出后续候选，记录自己的选择与下一项20分钟行动。"
+      ],
+      "acceptance": [
+        "能用自己的话说明所选问题和一种方法，或解释一个实际检查；不会以AI生成长文代替理解。",
+        "有来源、实际材料和明确的未知点；没有编造认领、运行或创新结论。",
+        "个人状态足以让本人的AI或另一个AI接续；下一步具有输入、开始方式和小成果。"
+      ],
+      "unknowns": [
+        "当前兴趣与想研究的问题",
+        "相关基础、本周时间与设备",
+        "已经有的个人材料和可访问来源"
+      ],
+      "sources": [
+        "S01",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "limits": "这是自主探索入口，不是M8作业；任何既有实验分析都只是可选方向。无需知道负责人私有聊天内容才可开始。",
+      "first_action": "选一个日常操作现象，写下自己好奇的问题；由AI帮助找一个能实际阅读的方法例子。",
+      "status": "PROPOSED_NOT_YET_ACCEPTED",
+      "version": "1.4.0",
+      "planned_start": "2026-12-02",
+      "proposed_check_in": "2026-12-05",
+      "proposed_delivery": "2026-12-08",
+      "timezone": "Asia/Shanghai",
+      "actual_result_status": "NOT_RUN",
+      "ai_packet": "packets/evidence.zh-CN.md",
+      "previous_task_id": "AURA-W01-EVIDENCE",
+      "continuation_required": true,
+      "member_choice_required": true
+    }
+  ],
+  "first_competition_target": "清华大学第四十五届挑战杯",
+  "official_midterm_deadline": "2026-12-14T23:59:00+08:00",
+  "filed_application_title": "AURA-Embodied:面向多场景迁移的自主机器人操作智能系统",
+  "research_scope": "broad_manipulation_intelligence_transfer_across_multiple_capabilities",
+  "initial_member_ownership": "one_bounded_member_selected_deliverable_then_grow",
+  "contribution_policy": "actual_historical_and_new_work_no_preset_percentages"
+}
