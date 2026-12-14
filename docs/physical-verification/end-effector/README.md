@@ -2,13 +2,19 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-14 更新　·　末端执行器装配与干涉检查　·　尚未完成新版实物验证
+2026-12-14 更新　·　姿态保持与结构验证　·　尚未完成新版实物验证
 
 当目标被两侧更高的物品挡住时，即使工作手指有地方伸进去，其余手指也可能先撞到邻物。我们用同一组障碍物、相同的工作指进入深度，对比了两种接近方式。
 
 ![窄通道几何对比。整体下降时两侧闲置指与障碍物干涉，分开控制高度时两侧留有间隙。示意图省略传动机构。](channel.svg)
 
 **CAD 结果**　整体下降时，左右两侧均出现干涉。保持工作指进入深度不变、让其余手指停在较高位置后，该测试位姿没有检测到实体重叠。下一步要在台架上检查软指变形、间隙和气管拖拽是否会抵消这一收益。
+
+## D2.17　张开手指时，指尖能否保持同一高度？
+
+保持手指朝向和保持指尖高度是两个不同的问题。连杆能保持指座相对手掌的角度，但指尖仍会沿圆弧升降。我们给升降机构增加了独立导向，并把高度补偿加入开口规划。名义模型中，22 个采样姿态通过了本轮几何检查。旧的紧凑收纳位则出现了新的干涉，因此下一步要实测可用范围，再交给决策模块。
+
+针对打印支架可能晃动的问题，我们将驱动器移近各模块的径向中心线，改用包围式支架。相同假设下，四组简化计算都显示新支架变形较小。代价是自重和收纳尺寸增加。台架试验将先测滑动阻力、间隙和复位误差，再单独检查夹持力矩与指尖挠度。暂不申报额定载荷。
 
 ## D2.16　保持抓取开口，减少外侧占用
 
@@ -34,7 +40,7 @@
 
 | 工作项 | 已有证据 | 还需要验证 |
 | --- | --- | --- |
-| 伸缩与收纳 | 保留两条机械路线。候选方案的单侧名义行程增加约 25%，收起时的水平包络面积减小约 18%，高度变化很小 | 深度增加后，原方案在部分姿态下更窄。两条路线继续并行测试 |
+| 伸缩与收纳 | 保留两条机械路线。早期比较中，候选方案的单侧名义行程增加约 25%。本轮加强结构后收纳尺寸有所增加，须重新比较 | 深度增加后，原方案在部分姿态下更窄。两条路线继续并行测试 |
 | 模块化装配 | 两种方案找到共同的拆装姿态，保留提前拉出时发生干涉的反例 | 单模块拆装、重复定位、换指后的管线走向 |
 | 垂直运动 | 比较了工作指与闲置指高度对避障的影响 | 实际驱动件尺寸、升降速度、受载摆动及断电保持 |
 | 承载与稳定性 | 已做初步力矩估算。当前双指夹取的目标载荷仍缺少余量 | 记录质量、重心、静载变形、反向间隙和滑移 |
@@ -48,7 +54,9 @@
 
 ## English summary
 
-The current study compares two end-effector designs for mixed, cluttered bins. In one CAD scene, lowering the entire tool caused two collisions. Keeping the inactive fingers higher cleared the same obstacles at equal working depth. The newer candidate has a smaller parked footprint, but the earlier design still fits some deeper approaches better. Both remain under evaluation.
+The current study compares two end-effector designs for mixed, cluttered bins. In one CAD scene, lowering the entire tool caused two collisions. Keeping the inactive fingers higher cleared the same obstacles at equal working depth. Approach depth, available width and the installed guides all affect which design fits. Both remain under evaluation.
+
+D2.17 separates finger orientation from contact height. Coordinated lift compensated for the linkage arc in the ideal model. We checked 22 sampled poses and found an interference in a separate, previously used parking pose. A revised support reduced calculated frame motion in four simplified comparisons while adding weight and bulk. Bench tests will measure binding, backlash and return error before any load claims.
 
 D2.16 compares three manual mounting positions. In one matched CAD approach, changing the setup reduced the overall width by about 19% at the same finger gap and tip height. This also increased the smallest reachable gap and changed the required hose slack. The planner must account for the installed setup. No real grasp or automatic tool change is claimed.
 
