@@ -10,6 +10,14 @@
 
 **CAD 结果**　整体下降时，左右两侧均出现干涉。保持工作指进入深度不变、让其余手指停在较高位置后，该测试位姿没有检测到实体重叠。下一步要在台架上检查软指变形、间隙和气管拖拽是否会抵消这一收益。
 
+## D2.16　保持抓取开口，减少外侧占用
+
+同一个纸盒，两侧手指的位置和高度都相同，机械臂能否在更窄的空间里接近它？本轮在同一抓取位姿下对比了三种手动安装位置。调整安装位置并重新分配伸展与升降行程后，其中一种构型的横向外廓缩小了约 19%。代价是抓取小物体时的最小开口变大，气管余量也需要重新调整。
+
+两个候选机构现在都有三档安装位置。我们用装反、未解锁就拉出等操作检查了几何限位，并保留了拆装过程中的干涉案例。下一步先做小样，测量多次拆装后的指尖偏差和管线牵引力。紧固件防松、承载能力及带压工作仍待实测。
+
+**与决策模块的关系**　手动安装位置属于当前设备状态。规划器在这个状态下选择可行的抓取姿态、开口和手指高度。只有同时满足接触位置、周边空间和管线约束的动作才进入候选集合。以上为设计目标，尚未完成机器人实测。
+
 ## D2.15　两种方案都要能装、能拆
 
 更换一根手指所在的模块时，其他三根能不能留在原位？
@@ -41,6 +49,8 @@
 ## English summary
 
 The current study compares two end-effector designs for mixed, cluttered bins. In one CAD scene, lowering the entire tool caused two collisions. Keeping the inactive fingers higher cleared the same obstacles at equal working depth. The newer candidate has a smaller parked footprint, but the earlier design still fits some deeper approaches better. Both remain under evaluation.
+
+D2.16 compares three manual mounting positions. In one matched CAD approach, changing the setup reduced the overall width by about 19% at the same finger gap and tip height. This also increased the smallest reachable gap and changed the required hose slack. The planner must account for the installed setup. No real grasp or automatic tool change is claimed.
 
 In D2.15 both designs cleared 40 sampled removal positions each with neighboring modules present. Pulling outward too early produced interference on both. The updated designs address fastener clearance and joint support. A third concept kept the ideal contact height constant but failed the mid-stroke packaging check in all four layouts tested.
 
