@@ -2,13 +2,21 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　两条机构路线与同条件比较　·　尚未完成新版实物验证
+2026-12-15 更新　·　闲置手指避障与装配检查　·　尚未完成新版实物验证
 
 当目标被两侧更高的物品挡住时，即使工作手指有地方伸进去，其余手指也可能先撞到邻物。我们用同一组障碍物、相同的工作指进入深度，对比了两种接近方式。
 
 ![窄通道几何对比。整体下降时两侧闲置指与障碍物干涉，分开控制高度时两侧留有间隙。示意图省略传动机构。](channel.svg)
 
 **CAD 结果**　整体下降时，左右两侧均出现干涉。保持工作指进入深度不变、让其余手指停在较高位置后，该测试位姿没有检测到实体重叠。下一步要在台架上检查软指变形、间隙和气管拖拽是否会抵消这一收益。
+
+## D2.20　怎样给闲置手指留出空间？
+
+同一个纸盒、同一抓取开口与进入深度下，我们保持闲置指的高度不变，尝试将它们稍微向外移。连杆方案中，手指利用了机身下方原有的空隙，离纸盒更远，机头外宽仍然相同。再继续向外移，箱壁余量就会减少。
+
+齿轮齿条方案中，一种装配方式虽然静止时没有碰撞，拆卸时气管却挡住了工具。工作指和闲置指分别选择安装位置后，所测姿态的工具通道恢复畅通。
+
+这两项发现来自 CAD。后续决策应同时考虑工作指与闲置指、周围物体和箱壁的位置。台架上将检查实际气管形变、定位间隙和受力偏移，再比较两种机构。尚无本轮实物抓取成功率或额定载荷。
 
 ## D2.19　两条机构路线并行验证
 
@@ -67,6 +75,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.20.** Moving the raised fingers outward improved clearance around the same carton without increasing the linkage head’s width in one tested pose. On the rack, an air line blocked tool withdrawal even though the installed parts fit. Using different mounts on the two pairs cleared the modelled tool paths. The next bench checks will measure hose movement and deflection. Both mechanisms remain active. These are CAD findings.
 
 **D2.19.** Both mechanisms remain active. At the same carton opening and working depth, the linkage gained wall clearance while the rack kept the raised fingers farther from the object. A different rack seat also reduced the exterior span. Both drive estimates fell short somewhere in the stroke under a lower-friction assumption. Supported bench tests will compare guide play, transmission strength and slip. These are CAD and calculation results only.
 
