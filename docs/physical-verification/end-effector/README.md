@@ -2,13 +2,19 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-14 更新　·　狭窄空间的构型与进场角度选择　·　尚未完成新版实物验证
+2026-12-15 更新　·　两条机构路线与同条件比较　·　尚未完成新版实物验证
 
 当目标被两侧更高的物品挡住时，即使工作手指有地方伸进去，其余手指也可能先撞到邻物。我们用同一组障碍物、相同的工作指进入深度，对比了两种接近方式。
 
 ![窄通道几何对比。整体下降时两侧闲置指与障碍物干涉，分开控制高度时两侧留有间隙。示意图省略传动机构。](channel.svg)
 
 **CAD 结果**　整体下降时，左右两侧均出现干涉。保持工作指进入深度不变、让其余手指停在较高位置后，该测试位姿没有检测到实体重叠。下一步要在台架上检查软指变形、间隙和气管拖拽是否会抵消这一收益。
+
+## D2.19　两条机构路线并行验证
+
+保留齿轮齿条伸缩与平行连杆两条路线。以同一个纸盒为对象，统一抓取开口和指尖进入深度后，连杆方案离箱壁更远，齿条方案抬起的闲置手指离纸盒更远。调整齿条方案的安装档位也能减少外侧占用。以上均为几何模型结果。
+
+**这对决策有什么影响？** 需要同时检查料箱外侧余量、非工作手指与目标的距离，以及物体表面是否容易打滑。降低假设摩擦系数后，两条路线都无法在全行程满足原定驱动力要求。下一步分开测导向间隙、传动承载和真实软指的滑移条件，先取得可比较的台架数据。
 
 ## D2.18　开口相同，为什么一个能进料箱、另一个会碰壁？
 
@@ -61,6 +67,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.19.** Both mechanisms remain active. At the same carton opening and working depth, the linkage gained wall clearance while the rack kept the raised fingers farther from the object. A different rack seat also reduced the exterior span. Both drive estimates fell short somewhere in the stroke under a lower-friction assumption. Supported bench tests will compare guide play, transmission strength and slip. These are CAD and calculation results only.
 
 **D2.18.** In a matched carton approach, unused carrier length caused a wall collision. Both a shorter carrier and a different manual seat cleared the entry. The modeled four-finger parked area fell by about 27% and estimated dry mass by about 8% versus the previous revision. For a round cup, obstacle height changed which approach angles worked. These checks support using neighbor height, current tooling and entry clearance in grasp planning. The compact reference drive falls short in the two-finger friction-only load case. Physical fit, grip and recovery still need bench evidence.
 
