@@ -2,13 +2,19 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　可打印升降导向与验证计划　·　尚未完成新版实物验证
+2026-12-15 更新　·　末端导向精度与换向测试计划　·　尚未完成新版实物验证
 
 当目标被两侧更高的物品挡住时，即使工作手指有地方伸进去，其余手指也可能先撞到邻物。我们用同一组障碍物、相同的工作指进入深度，对比了两种接近方式。
 
 ![窄通道几何对比。整体下降时两侧闲置指与障碍物干涉，分开控制高度时两侧留有间隙。示意图省略传动机构。](channel.svg)
 
 **CAD 结果**　整体下降时，左右两侧均出现干涉。保持工作指进入深度不变、让其余手指停在较高位置后，该测试位姿没有检测到实体重叠。下一步要在台架上检查软指变形、间隙和气管拖拽是否会抵消这一收益。
+
+## D2.22　怎样区分指尖晃动和结构变形？
+
+当手指伸入狭窄空间，导向件很小的转角也会放大成指尖位移。我们把前后倾斜、左右倾斜和绕竖轴扭转分开比较。不同导向形式各有优势。首轮试制优先选择能同时减小两个方向倾斜、又能复用现有零件的方案。抗扭表现较好的备选方案仍需验证受力变形。
+
+两条径向机构路线均保留。四套装配模型已重新导入并完成指定姿态的几何检查。下一步将在相同测量位置和侧向力下记录换向位移、滑动阻力与磨损，区分装配间隙和结构挠度，再确定抓取进场所需余量。暂无新版实物精度或载荷结论。
 
 ## D2.21　如何降低试制成本，同时控制晃动？
 
@@ -81,6 +87,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.22.** The lift comparison separates tilt in two directions from twist about the vertical axis. The first print candidate limits both tilts and reuses earlier parts. The alternative with less angular play in twist still needs a stiffness test. Four assembly models across both radial mechanisms passed reimport and scoped pose checks. Bench work will compare reversal, drag and wear under matched conditions before updating approach margins. Physical accuracy and payload remain unverified.
 
 **D2.21.** Both radial mechanisms now have a common printable lift-guide candidate. Small fit specimens will help compare drag, tip motion and wear against a metal-guide baseline before a full build. The CAD assemblies reopened successfully. Product cost, payload and repeatability still require physical measurements.
 
