@@ -2,7 +2,15 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　末端导向精度与换向测试计划　·　尚未完成新版实物验证
+2026-12-15 更新　·　狭窄空间适配与受力分析　·　尚未完成新版实物验证
+
+## D2.23　障碍物更高时，闲置手指还能避开吗？
+
+本轮在更高的障碍物之间放置同一个纸盒，比较两种机构各自的双指和四指配置。四种装配模型中，仅一种对置双指配置在指定入口姿态下完成了无干涉的垂直进场。四指配置即使抬起闲置手指，部分结构仍会碰到邻物。这给拣选决策增加了一个判断条件。除了计算指尖开口，还要用当前安装配置和管路外形检查整条进场路径。
+
+我们还检查了手指合拢时保持指尖等高所需的运动补偿，并用有限元分析比较了关键零件的刚度。下一步先测换向空程、带管起动阻力和受力变形，再决定材料与驱动选型。两条机构路线均保留。现阶段尚无新版样机负载、抓取成功率或作业效率的实测结论。
+
+## 前期对照　障碍物较低时的分区避让
 
 当目标被两侧更高的物品挡住时，即使工作手指有地方伸进去，其余手指也可能先撞到邻物。我们用同一组障碍物、相同的工作指进入深度，对比了两种接近方式。
 
@@ -87,6 +95,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.23.** With taller obstacles around the same target, only one opposed pair among four modeled configurations cleared the specified vertical approach. Raising the unused fingers alone no longer provided clearance. The planner should check the installed head and service lines along the entire approach. We also evaluated height compensation during closure and compared component stiffness with finite elements. The next bench checks separate joint play, lift drag with hoses and elastic deflection. Both radial mechanisms remain under study. No hardware payload or pick success claim follows.
 
 **D2.22.** The lift comparison separates tilt in two directions from twist about the vertical axis. The first print candidate limits both tilts and reuses earlier parts. The alternative with less angular play in twist still needs a stiffness test. Four assembly models across both radial mechanisms passed reimport and scoped pose checks. Bench work will compare reversal, drag and wear under matched conditions before updating approach margins. Physical accuracy and payload remain unverified.
 
