@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 545" width="1200" height="545" role="img" aria-labelledby="title description"><title id="title">Equal-depth approach in a narrow channel</title><desc id="description">Front schematic with the active pair hidden. Two passive fingers intersect the neighbors on the left. On the right these fingers remain clear.</desc><rect width="1200" height="545" fill="#f3f6fb"/>
+<text x="40" y="45" font-size="20" font-weight="700" font-family="Arial, Noto Sans CJK SC, sans-serif" fill="#34577a">AURA     /     PHYSICAL VERIFICATION                                      NOCTIGRIP    R2      •      CAD STUDY</text>
+<path d="M40,68 L1160,68" stroke="#c0ccd8" stroke-width="2"/>
+<rect x="40" y="96" width="540" height="380" rx="12" fill="#ffffff"/>
+<text x="62" y="135" font-size="22" font-weight="700" font-family="Arial, Noto Sans CJK SC, sans-serif" fill="#b83d36">A     整体下降   /   Lower all fingers</text>
+<rect x="65" y="346" width="180" height="76" rx="3" fill="#99adbf"/>
+<rect x="65" y="346" width="180" height="7" rx="0" fill="#66849d"/>
+<rect x="375" y="346" width="180" height="76" rx="3" fill="#99adbf"/>
+<rect x="375" y="346" width="180" height="7" rx="0" fill="#66849d"/>
+<rect x="260" y="366" width="100" height="56" rx="2" fill="#edb152"/>
+<text x="273" y="401" font-size="16" font-weight="700" font-family="Arial, Noto Sans CJK SC, sans-serif" fill="#503712">TARGET</text>
+<rect x="141" y="190" width="56" height="175" rx="7" fill="#244766"/>
+<rect x="146" y="350" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="146" y="328" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="146" y="306" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="141" y="346" width="56" height="19" rx="2" fill="#b83d36"/>
+<rect x="423" y="190" width="56" height="175" rx="7" fill="#244766"/>
+<rect x="428" y="350" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="428" y="328" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="428" y="306" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="423" y="346" width="56" height="19" rx="2" fill="#b83d36"/>
+<rect x="120" y="176" width="380" height="24" rx="5" fill="#244766"/>
+<text x="62" y="459" font-size="21" font-weight="700" font-family="Arial, Noto Sans CJK SC, sans-serif" fill="#b83d36">两侧干涉    /    Both sides collide</text>
+<rect x="620" y="96" width="540" height="380" rx="12" fill="#ffffff"/>
+<text x="642" y="135" font-size="22" font-weight="700" font-family="Arial, Noto Sans CJK SC, sans-serif" fill="#007b68">B     分组升降   /   Lift inactive pair</text>
+<rect x="645" y="346" width="180" height="76" rx="3" fill="#99adbf"/>
+<rect x="645" y="346" width="180" height="7" rx="0" fill="#66849d"/>
+<rect x="955" y="346" width="180" height="76" rx="3" fill="#99adbf"/>
+<rect x="955" y="346" width="180" height="7" rx="0" fill="#66849d"/>
+<rect x="840" y="366" width="100" height="56" rx="2" fill="#edb152"/>
+<text x="853" y="401" font-size="16" font-weight="700" font-family="Arial, Noto Sans CJK SC, sans-serif" fill="#503712">TARGET</text>
+<rect x="721" y="190" width="56" height="110" rx="7" fill="#244766"/>
+<rect x="726" y="285" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="726" y="263" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="726" y="241" width="46" height="6" rx="2" fill="#45698c"/>
+<path d="M749,303 L749,343" stroke="#007b68" stroke-width="3"/>
+<path d="M739,303 L759,303" stroke="#007b68" stroke-width="3"/>
+<path d="M739,343 L759,343" stroke="#007b68" stroke-width="3"/>
+<rect x="1003" y="190" width="56" height="110" rx="7" fill="#244766"/>
+<rect x="1008" y="285" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="1008" y="263" width="46" height="6" rx="2" fill="#45698c"/>
+<rect x="1008" y="241" width="46" height="6" rx="2" fill="#45698c"/>
+<path d="M1031,303 L1031,343" stroke="#007b68" stroke-width="3"/>
+<path d="M1021,303 L1041,303" stroke="#007b68" stroke-width="3"/>
+<path d="M1021,343 L1041,343" stroke="#007b68" stroke-width="3"/>
+<rect x="700" y="176" width="380" height="24" rx="5" fill="#244766"/>
+<text x="642" y="459" font-size="21" font-weight="700" font-family="Arial, Noto Sans CJK SC, sans-serif" fill="#007b68">两侧留隙    /    Both sides clear</text>
+<text x="40" y="518" font-size="20" font-weight="500" font-family="Arial, Noto Sans CJK SC, sans-serif" fill="#36536d">工作指位于图面前后，图中省略。   •   Active pair hidden at equal insertion depth. Schematic only.</text>
+</svg>

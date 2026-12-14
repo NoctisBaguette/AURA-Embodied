@@ -6,6 +6,8 @@ Research project exploring generalizable physical agents through adaptive manipu
 
 ---
 
+[物理验证 · 末端执行器进展 / Physical verification · End effector](docs/physical-verification/end-effector/README.md)
+
 ## Research Direction
 
 **Adaptive Robotic Manipulation Intelligence**
