@@ -2,7 +2,7 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-14 更新　·　机械方案对比　·　尚未完成新版实物验证
+2026-12-14 更新　·　末端执行器装配与干涉检查　·　尚未完成新版实物验证
 
 当目标被两侧更高的物品挡住时，即使工作手指有地方伸进去，其余手指也可能先撞到邻物。我们用同一组障碍物、相同的工作指进入深度，对比了两种接近方式。
 
@@ -10,12 +10,24 @@
 
 **CAD 结果**　整体下降时，左右两侧均出现干涉。保持工作指进入深度不变、让其余手指停在较高位置后，该测试位姿没有检测到实体重叠。下一步要在台架上检查软指变形、间隙和气管拖拽是否会抵消这一收益。
 
-## 本轮进展
+## D2.15　两种方案都要能装、能拆
+
+更换一根手指所在的模块时，其他三根能不能留在原位？
+
+两种方案现在可以共用一个拆装姿态。仿真中，保留相邻模块和它们的管线，先断开待拆模块的管线、解除锁定，再将它抬起后向外取出。两种方案各检查了 40 个位置，均未发现实体重叠。提前向外拉则两种方案都会卡住。这个结果说明操作顺序也要写进系统约束。
+
+- **结构改进**　一个方案增加了运动件的避让空间，另一个方案为手指关节增加了支撑。实际刚度和松动程度还要测量。
+- **新方案筛选**　第三种方案能在理论上抵消伸展时的高度变化，但四种候选布局在中间位置都有干涉。先保留设计记录，继续改进前两种方案。
+- **下一项台架实验**　先用小样测装配松紧，再比较连续十次拆装后的指尖位置偏差，并记录接入气管前后的变化。复装误差会影响视觉给出的抓取位姿能否准确执行。
+
+以上为离散姿态的几何检查。实物装配、连续运动、抓取成功率及负载能力仍待验证。
+
+## 进展汇总
 
 | 工作项 | 已有证据 | 还需要验证 |
 | --- | --- | --- |
 | 伸缩与收纳 | 保留两条机械路线。候选方案的单侧名义行程增加约 25%，收起时的水平包络面积减小约 18%，高度变化很小 | 深度增加后，原方案在部分姿态下更窄。两条路线继续并行测试 |
-| 模块化装配 | 检查了手指安装、工具可达性和气管空间，发现部分姿态下工具受阻 | 单模块拆装、重复定位、换指后的管线走向 |
+| 模块化装配 | 两种方案找到共同的拆装姿态，保留提前拉出时发生干涉的反例 | 单模块拆装、重复定位、换指后的管线走向 |
 | 垂直运动 | 比较了工作指与闲置指高度对避障的影响 | 实际驱动件尺寸、升降速度、受载摆动及断电保持 |
 | 承载与稳定性 | 已做初步力矩估算。当前双指夹取的目标载荷仍缺少余量 | 记录质量、重心、静载变形、反向间隙和滑移 |
 
@@ -30,7 +42,9 @@
 
 The current study compares two end-effector designs for mixed, cluttered bins. In one CAD scene, lowering the entire tool caused two collisions. Keeping the inactive fingers higher cleared the same obstacles at equal working depth. The newer candidate has a smaller parked footprint, but the earlier design still fits some deeper approaches better. Both remain under evaluation.
 
-The next milestone is a supported, unpowered module test. It will measure access, play, hose drag and loaded deflection. Payload, cycle time, recovery and grasp success remain unverified for this revision.
+In D2.15 both designs cleared 40 sampled removal positions each with neighboring modules present. Pulling outward too early produced interference on both. The updated designs address fastener clearance and joint support. A third concept kept the ideal contact height constant but failed the mid-stroke packaging check in all four layouts tested.
+
+The next milestone is a supported, unpowered module test. It will measure fingertip alignment after ten refits, play, hose drag and loaded deflection. Payload, cycle time, recovery and grasp success remain unverified for this revision.
 
 [物理验证总览 · Physical verification](../README.md) · [授权成员工程档案 · Restricted engineering archive](https://github.com/NoctisBaguette/NoctiGrip/tree/planning/end-effector-r2-20261126/docs/end_effector_r2/archive)
 
