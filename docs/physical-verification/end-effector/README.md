@@ -2,13 +2,21 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-14 更新　·　姿态保持与结构验证　·　尚未完成新版实物验证
+2026-12-14 更新　·　狭窄空间的构型与进场角度选择　·　尚未完成新版实物验证
 
 当目标被两侧更高的物品挡住时，即使工作手指有地方伸进去，其余手指也可能先撞到邻物。我们用同一组障碍物、相同的工作指进入深度，对比了两种接近方式。
 
 ![窄通道几何对比。整体下降时两侧闲置指与障碍物干涉，分开控制高度时两侧留有间隙。示意图省略传动机构。](channel.svg)
 
 **CAD 结果**　整体下降时，左右两侧均出现干涉。保持工作指进入深度不变、让其余手指停在较高位置后，该测试位姿没有检测到实体重叠。下一步要在台架上检查软指变形、间隙和气管拖拽是否会抵消这一收益。
+
+## D2.18　开口相同，为什么一个能进料箱、另一个会碰壁？
+
+同一个纸盒、相同开口与进入深度，长指座的空余部分会先碰到箱壁。换成短指座，或者提前调整长指座上的安装位置，两种方案在相同入口姿态都能避开箱壁。四指短座相较上一轮的收拢占地面积减少约 27%，估算干重减少约 8%。这些数据来自 CAD 和质量估算。
+
+杯子实验用几何模型比较了两种障碍物高度。对置双指在某一进场角度能越过较低的箱壁，但气管支架会碰到较高的障碍物。进场前微调腕部朝向后，两种高度下都没有检出干涉。四指构型即使抬起闲置手指，机身仍可能过宽。
+
+**给感知与决策组的建议**　除了目标大小，还要输入邻物高度、剩余通道宽度及当前安装构型。先筛掉会发生干涉的进入和退出路径，再根据抓取能力和动作成本选择吸附、包络或混合方式。轻量驱动的额定扭矩未通过预设的双指纯摩擦夹持工况，暂不承诺载荷。
 
 ## D2.17　张开手指时，指尖能否保持同一高度？
 
@@ -40,7 +48,7 @@
 
 | 工作项 | 已有证据 | 还需要验证 |
 | --- | --- | --- |
-| 伸缩与收纳 | 保留两条机械路线。早期比较中，候选方案的单侧名义行程增加约 25%。本轮加强结构后收纳尺寸有所增加，须重新比较 | 深度增加后，原方案在部分姿态下更窄。两条路线继续并行测试 |
+| 伸缩与收纳 | 保留两条机械路线。早期比较中，候选方案的单侧名义行程增加约 25%。上一轮加强结构后收纳尺寸有所增加，这一轮短座降低了收拢占地 | 深度增加后，原方案在部分姿态下更窄。两条路线继续并行测试 |
 | 模块化装配 | 两种方案找到共同的拆装姿态，保留提前拉出时发生干涉的反例 | 单模块拆装、重复定位、换指后的管线走向 |
 | 垂直运动 | 比较了工作指与闲置指高度对避障的影响 | 实际驱动件尺寸、升降速度、受载摆动及断电保持 |
 | 承载与稳定性 | 已做初步力矩估算。当前双指夹取的目标载荷仍缺少余量 | 记录质量、重心、静载变形、反向间隙和滑移 |
@@ -53,6 +61,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.18.** In a matched carton approach, unused carrier length caused a wall collision. Both a shorter carrier and a different manual seat cleared the entry. The modeled four-finger parked area fell by about 27% and estimated dry mass by about 8% versus the previous revision. For a round cup, obstacle height changed which approach angles worked. These checks support using neighbor height, current tooling and entry clearance in grasp planning. The compact reference drive falls short in the two-finger friction-only load case. Physical fit, grip and recovery still need bench evidence.
 
 The current study compares two end-effector designs for mixed, cluttered bins. In one CAD scene, lowering the entire tool caused two collisions. Keeping the inactive fingers higher cleared the same obstacles at equal working depth. Approach depth, available width and the installed guides all affect which design fits. Both remain under evaluation.
 
