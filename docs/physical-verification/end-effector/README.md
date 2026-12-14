@@ -2,13 +2,19 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　闲置手指避障与装配检查　·　尚未完成新版实物验证
+2026-12-15 更新　·　可打印升降导向与验证计划　·　尚未完成新版实物验证
 
 当目标被两侧更高的物品挡住时，即使工作手指有地方伸进去，其余手指也可能先撞到邻物。我们用同一组障碍物、相同的工作指进入深度，对比了两种接近方式。
 
 ![窄通道几何对比。整体下降时两侧闲置指与障碍物干涉，分开控制高度时两侧留有间隙。示意图省略传动机构。](channel.svg)
 
 **CAD 结果**　整体下降时，左右两侧均出现干涉。保持工作指进入深度不变、让其余手指停在较高位置后，该测试位姿没有检测到实体重叠。下一步要在台架上检查软指变形、间隙和气管拖拽是否会抵消这一收益。
+
+## D2.21　如何降低试制成本，同时控制晃动？
+
+本轮为两种末端执行器设计了共用的升降导向件，并用小试片比较配合间隙。设计检查发现，局部薄壁容易影响试制，导向间隙也会放大为指尖偏移。我们调整了受力面和行程末端的限位结构，保留金属导向方案用于对照。两条机构路线仍在并行推进。
+
+两套装配模型均已重新导入检查。下一步将记录打印耗材、工时、良率和反复滑动后的阻力与晃动，并将实测偏差用于抓取进场余量评估。现阶段尚未证实整机成本优势或实际承重。
 
 ## D2.20　怎样给闲置手指留出空间？
 
@@ -75,6 +81,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.21.** Both radial mechanisms now have a common printable lift-guide candidate. Small fit specimens will help compare drag, tip motion and wear against a metal-guide baseline before a full build. The CAD assemblies reopened successfully. Product cost, payload and repeatability still require physical measurements.
 
 **D2.20.** Moving the raised fingers outward improved clearance around the same carton without increasing the linkage head’s width in one tested pose. On the rack, an air line blocked tool withdrawal even though the installed parts fit. Using different mounts on the two pairs cleared the modelled tool paths. The next bench checks will measure hose movement and deflection. Both mechanisms remain active. These are CAD findings.
 
