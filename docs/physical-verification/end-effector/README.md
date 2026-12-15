@@ -2,7 +2,13 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　独立升降与回零验证方案　·　尚未完成新版实物验证
+2026-12-15 更新　·　紧凑构型与安装空间验证　·　尚未完成新版实物验证
+
+## D2.27　机身变低以后，能否进入更窄的空间？
+
+本轮比较了双指紧凑构型与可换模组构型。双指方案降低了收拢和抓取进场时的高度，但也占用了备用安装位置，部分出线方向还需要额外的侧向空间。因此，后续决策要根据物品开口、周边障碍高度和带线束的完整外形选择构型。
+
+我们增加了独立升降的参考位置检查，保留了齿条与连杆两条路线。下一步用试打印件和单模组台架测量重复定位、线束弯曲和装配偏差。当前结果限于几何模型与离线测试，整机实测仍待完成。
 
 ## D2.26　手指高度不同，系统怎么确认各自回到原位？
 
@@ -115,6 +121,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.27.** The compact two-finger model reduces height while using spare mounting space. Cable bends affect the clearance needed to reach cluttered objects. We retained the modular alternative and both radial mechanisms. Physical checks of cable routing and repeatable return remain pending.
 
 **D2.26.** We reduced the modeled parked height and checked a pose with independent fingertip heights at a fixed opening. In an offline timing study, the tips could remain level while the opening lagged the target. The next bench trial will compare measured return positions with drive feedback and examine lost position, stale readings and repeatability after reassembly. Both mechanical approaches remain active. Hardware performance is unverified.
 
