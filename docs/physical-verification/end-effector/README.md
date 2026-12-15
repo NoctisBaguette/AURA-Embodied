@@ -2,7 +2,13 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　狭窄空间适配与受力分析　·　尚未完成新版实物验证
+2026-12-15 更新　·　指尖高度补偿与装配检查　·　尚未完成新版实物验证
+
+## D2.24　开合时如何保持指尖高度？
+
+连杆可以保持手指朝向，但开合时指尖仍沿弧线移动。我们调整了结构，在相同开合行程下减少了所需的升降补偿。两种径向机构仍在并行比较。狭窄场景优先验证对置双指，固定高度下的径向移动仍保留另一套方案作对照。
+
+本轮在模型中发现了两类限制。手指收得很紧时，部分升降位置会发生干涉。小开口下，气管与紧固件之间的空间也很小。后续规划要根据手指数、开口和高度共同判断可行性。下一步用无动力试装件测量换向间隙、气管拖拽和指尖变形，再决定哪些动作可以进入技能库。当前结果来自几何检查和简化受力分析，实物验证仍待完成。
 
 ## D2.23　障碍物更高时，闲置手指还能避开吗？
 
@@ -95,6 +101,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.24.** A revised linkage reduces the vertical compensation needed for level closing. A second radial mechanism remains in the comparison. Some narrow openings still conflict with the lift or neighbouring stations, and the pneumatic line runs close to a fastener. The next unpowered checks will measure joint play, hose drag and deflection before these poses are used in manipulation skills. Physical performance remains unverified.
 
 **D2.23.** With taller obstacles around the same target, only one opposed pair among four modeled configurations cleared the specified vertical approach. Raising the unused fingers alone no longer provided clearance. The planner should check the installed head and service lines along the entire approach. We also evaluated height compensation during closure and compared component stiffness with finite elements. The next bench checks separate joint play, lift drag with hoses and elastic deflection. Both radial mechanisms remain under study. No hardware payload or pick success claim follows.
 
