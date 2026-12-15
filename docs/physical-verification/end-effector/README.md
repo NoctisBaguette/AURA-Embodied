@@ -2,7 +2,15 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　指尖高度补偿与装配检查　·　尚未完成新版实物验证
+2026-12-15 更新　·　线管安装与通道干涉检查　·　尚未完成新版实物验证
+
+## D2.25　指尖伸得进去，整只手能进去吗？
+
+本轮沿用连杆与齿条两条路线，比较了同一纸盒和不同高度的障碍物。连杆双指在本次狭窄通道模型中可以进场。齿条方案先碰到管架，继续检查还发现传动件也会碰壁。下一轮将一起调整管路与传动布局，保留齿条在固定高度下平移的优势。
+
+我们还调整了管线固定位置，缩小了收拢时的外形，并设计了两件试打印小样，便于检查带插头的线能否从侧面装入。新的离线检查会区分已发现干涉、给定条件下未见碰壁和未覆盖的组合。后续选抓取策略时，要同时考虑手指数量、开口、构型和障碍物高度。
+
+**下一步**　先断电、断气试装，测量线管拖拽、齿轮间隙、换向空程和重复装配后的偏差。当前证据限于模型与计算。载荷、闭环执行和拣选成功率仍待实测。
 
 ## D2.24　开合时如何保持指尖高度？
 
@@ -101,6 +109,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.25.** An opposed linkage pair cleared the modeled narrow approach. The rack exposed interference in both its line guide and drive, so both remain targets for repackaging. We reduced parked bulk and prepared two side-loading guide samples. An offline check now separates wall interference from untested configurations. Physical fit, retention, drive effort and picking results remain open.
 
 **D2.24.** A revised linkage reduces the vertical compensation needed for level closing. A second radial mechanism remains in the comparison. Some narrow openings still conflict with the lift or neighbouring stations, and the pneumatic line runs close to a fastener. The next unpowered checks will measure joint play, hose drag and deflection before these poses are used in manipulation skills. Physical performance remains unverified.
 
