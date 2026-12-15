@@ -2,7 +2,13 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　末端执行器的管线约束与动作顺序验证　·　尚未完成新版实物验证
+2026-12-15 更新　·　可换指座与管线支撑的设计验证　·　尚未完成新版实物验证
+
+## D2.29　换指方便了，还能保持小开口吗？
+
+我们修改了手指锁紧方式，给不同的伸缩机构分别设计了拆装路径。在原来发生干涉的一组小开口姿态下，新结构通过了几何采样检查。另一种机构保留了手动切换安装位置的能力。选择安装位置时需要同步调整管线支撑。
+
+简化仿真显示，加强支架有助于减小侧向变形，但实际管线拖拽和打印偏差还可能造成摩擦。下一步先验证单个接口的重复拆装、管线间隙和升降换向误差。大开口下的几何检查仍有分歧，暂不把它列为可保证的抓取范围。
 
 ## D2.28　为什么同样的开口，有时能抓，有时会卡住？
 
@@ -127,6 +133,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.29.** Revised finger retention cleared a previously obstructed narrow grasp in sampled geometry. Both mechanism options retain a common tool interface with separate removal paths. The guide comparison suggests less flex, while actual line forces and the largest opening still require verification. The next bench checks cover repeated exchanges and reversal play.
 
 **D2.28.** The requested opening can be clear at one finger height and blocked at another. We checked the service lines and tool retention, then screened an alternative order of lift and closure. The sampled poses cleared the modeled checks. Continuous motion, line drag, reversal play and repeatability after tool changes still need physical testing.
 
