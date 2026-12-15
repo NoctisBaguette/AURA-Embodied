@@ -2,7 +2,13 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　线管安装与通道干涉检查　·　尚未完成新版实物验证
+2026-12-15 更新　·　独立升降与回零验证方案　·　尚未完成新版实物验证
+
+## D2.26　手指高度不同，系统怎么确认各自回到原位？
+
+本轮继续比较连杆和齿条机构。我们调整了管线支撑，缩小了收拢高度，并检查了双指在同一开口下分别升降的构型。对于连杆机构，手指保持竖直时，开合动作仍会改变指尖高度。下一步将在独立升降控制中加入高度补偿，保留齿条方案作对照。
+
+离线测试发现，指尖接近同一高度时，实际开口仍可能跟不上指令。后续抓取技能要分别核对开口、两侧高度和吸盘位置。断电丢失位置、数据过期或传感器读数不一致时，系统应暂停自动执行。下一步用单模组台架和外部量具检查回零偏差、换向间隙和重复装配误差。现有证据限于几何检查与仿真，实物精度和抓取成功率仍待验证。
 
 ## D2.25　指尖伸得进去，整只手能进去吗？
 
@@ -109,6 +115,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.26.** We reduced the modeled parked height and checked a pose with independent fingertip heights at a fixed opening. In an offline timing study, the tips could remain level while the opening lagged the target. The next bench trial will compare measured return positions with drive feedback and examine lost position, stale readings and repeatability after reassembly. Both mechanical approaches remain active. Hardware performance is unverified.
 
 **D2.25.** An opposed linkage pair cleared the modeled narrow approach. The rack exposed interference in both its line guide and drive, so both remain targets for repackaging. We reduced parked bulk and prepared two side-loading guide samples. An offline check now separates wall interference from untested configurations. Physical fit, retention, drive effort and picking results remain open.
 
