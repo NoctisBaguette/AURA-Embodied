@@ -2,7 +2,13 @@
 
 **挑战杯｜面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
 
-2026-12-15 更新　·　紧凑构型与安装空间验证　·　尚未完成新版实物验证
+2026-12-15 更新　·　末端执行器的管线约束与动作顺序验证　·　尚未完成新版实物验证
+
+## D2.28　为什么同样的开口，有时能抓，有时会卡住？
+
+本轮把管线、可换指座和升降机构放回同一个模型，检查手指独立升降时的连接关系。我们发现，同样的目标开口在不同高度下可能出现内部干涉。调整升降和闭合的先后顺序后，一组离散姿态通过了几何检查。实际拣选还要同时考虑料箱底面、周围物体和连续运动过程。
+
+下一步用单侧样件分别测量换向间隙、管线拖拽和重复拆装后的偏差。后续抓取决策需要结合当前构型和接近路径来判断动作能否执行。现阶段尚未完成新版整机的带载测试。
 
 ## D2.27　机身变低以后，能否进入更窄的空间？
 
@@ -121,6 +127,8 @@
 - **首批验证物**　纸盒、软包装和圆柱杯。先用已知物验证，再用未参与调参的实物检查泛化。
 
 ## English summary
+
+**D2.28.** The requested opening can be clear at one finger height and blocked at another. We checked the service lines and tool retention, then screened an alternative order of lift and closure. The sampled poses cleared the modeled checks. Continuous motion, line drag, reversal play and repeatability after tool changes still need physical testing.
 
 **D2.27.** The compact two-finger model reduces height while using spare mounting space. Cable bends affect the clearance needed to reach cluttered objects. We retained the modular alternative and both radial mechanisms. Physical checks of cable routing and repeatable return remain pending.
 
