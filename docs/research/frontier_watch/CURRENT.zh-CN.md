@@ -1,5 +1,14 @@
 # AURA 前沿观察：当前研究雷达
 
+## 12月17日 — 当前决策增量
+
+[中文周报](2026/2026-12-17.zh-CN.md) · [English](2026/2026-12-17.md) · [中文交接](2026/2026-12-17-handoff.zh-CN.md) · [Handoff](2026/2026-12-17-handoff.md)。
+**M9a不变：**12月17日核实活动ref cd8185dbe36676c1edd90031e13a105795b617d5；Core v0.3/11月12日仅调试。所查记录无验收中立性/验证器，实时服务器未核实。
+**新增：**Re-Frame免训练空间接口（仅仿真）、PHASE潜历史、TSV共享特征异步验证（CF已适配）、SCALPEL动作局部补丁/回归、DAWN仅训练教师、CHIMERA混合/接触/压缩、RoboPRM局部排序（仿真成本）、iKUN承诺可达性v2。DEEP DIVE/BACKLOG，PHASE仅原候选设计参考。TAM/Vision-First READ。AIRoA 12月14日数据 READ/WATCH，每部分受限及条款，未下载。复核上游WM4VLA v2、ALTER、MIRACLE、PhAIL、Steer-S1 v2、Fast-RUA 12月11/13日；回顾及仅上游见报告。**零新增实验提名**；传感验收后原时效/失效候选，区分未来可行性与证据年龄。无紧急触发、新运行、分工或飞书同步。延伸WP1–WP4。
+
+---
+
+
 ## 12月10日 — 当前决策增量
 
 [中文周报](2026/2026-12-10.zh-CN.md) · [English](2026/2026-12-10.md) · [中文交接](2026/2026-12-10-handoff.zh-CN.md) · [Handoff](2026/2026-12-10-handoff.md)。

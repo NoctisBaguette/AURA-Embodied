@@ -1,5 +1,14 @@
 # AURA Frontier Watch — Current Research Radar
 
+## December 17 — current decision delta
+
+[Report](2026/2026-12-17.md) · [中文](2026/2026-12-17.zh-CN.md) · [Handoff](2026/2026-12-17-handoff.md) · [中文交接](2026/2026-12-17-handoff.zh-CN.md).
+**M9a unchanged:** active ref cd8185dbe36676c1edd90031e13a105795b617d5 checked Dec17; Core v0.3/Nov12 commissioning only. No accepted neutrality/verifier in inspected records, live server unverified.
+**New:** Re-Frame training-free spatial interface (simulation only), PHASE latent history, TSV shared-feature asynchronous verification (CF adapted), SCALPEL action-scoped patch/regression, DAWN train-only teacher, CHIMERA hybrid/contact/compression, RoboPRM local ranking (simulator cost), iKUN commitment reachability v2. DEEP DIVE, BACKLOG except PHASE existing candidate design reference. TAM/Vision-First READ. AIRoA Dec14 data READ/WATCH, gated per-part and terms; no downloads. Rechecked upstream WM4VLA v2, ALTER, MIRACLE, PhAIL, Steer-S1 v2, Fast-RUA Dec11/13; see report for lookbacks and upstream-only. **Zero newly nominated experiments**; existing evidence-freshness/invalidation remains after sensing acceptance; distinguish future viability and evidence age. No urgent trigger, new runs, assigned work or Feishu sync. WP1–WP4 extended.
+
+---
+
+
 ## December 10 — current decision delta
 
 [Report](2026/2026-12-10.md) · [中文](2026/2026-12-10.zh-CN.md) · [Handoff](2026/2026-12-10-handoff.md) · [中文交接](2026/2026-12-10-handoff.zh-CN.md).
