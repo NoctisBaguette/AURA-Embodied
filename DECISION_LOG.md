@@ -122,6 +122,40 @@ Revisit after experimental validation of candidate AETHER architectures, especia
 
 ---
 
+# DEC-0003
+
+## Date
+
+2026-12-12
+
+## Topic
+
+Adopt the Challenge Cup physical-system focus: reconfigurable composite grasping, affordance-driven joint decision, and feedback-aware parameterized skills.
+
+## Context
+
+The user confirmed the instructor's competition positioning and requested that it guide subsequent design and documentation. The concrete application is multi-category, disorderly stacked objects, with an initial object set of cartons, soft packaging and cylindrical cups.
+
+## Decision
+
+Use [Challenge Cup Scope 2026-12-12](docs/competition/CHALLENGE_CUP_SCOPE_2026-12-12.md) as the physical competition branch's design and evaluation baseline.
+
+Prioritize an assemblable, actively reconfigurable suction/compliant-contact end effector, joint selection of grasp mode/configuration/pose, and execution verification with bounded recovery. Include fingers, actuators, sensing, services and control in the complete design. Preserve AURA's wider research scope and the existing experimental protocols outside this branch.
+
+## Reasoning
+
+The competition contribution must connect structural design, manipulation decision and engineering value in one measurable task. Perception supplies object geometry, feasible contact regions, free space and uncertainty; class labels alone do not establish grasp affordances. Parameterized skills provide an inspectable execution boundary and explicit abnormal-state handling.
+
+## Evidence and limits
+
+This is an adopted goal and scope decision, not a new experimental result or a claim of established novelty. Unseen-object performance, success/recovery improvements and efficiency gains require held-out physical trials and matched baselines. Competition category, exact camera inventory and hardware completion remain subject to verification.
+
+## Future Re-evaluation Condition
+
+Revisit after the first single-module and contact tests, physical integration evidence, a change in competition requirements or the first matched closed-loop picking trials.
+
+---
+
 # Decision Template
 
 ## Decision ID

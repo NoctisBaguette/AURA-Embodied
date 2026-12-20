@@ -82,6 +82,18 @@ Learning
 
 ---
 
+## Challenge Cup Physical-System Focus / 挑战杯方向
+
+**面向多品类无序堆叠场景的自适应柔性抓取机器人系统**
+
+融合物体空间理解、抓取可供性推理、末端执行器构型调整与抓取策略自主选择，实现复杂非结构化场景下多品类、未知物体的自适应柔性抓取。
+
+This competition branch connects three contributions: an actively reconfigurable composite compliant end effector; affordance-driven joint selection of grasp mode, tool configuration and pose; and feedback-aware parameterized skills with bounded recovery. These are implementation and evaluation goals, with claims tied to physical evidence.
+
+Read the [2026-12-12 scope and implementation baseline](docs/competition/CHALLENGE_CUP_SCOPE_2026-12-12.md) for agreed priorities, hardware coverage, evaluation definitions and the immediate plan. Detailed mechanical engineering remains in the NoctiGrip implementation repository. AURA's broader manipulation-intelligence research scope continues alongside this focused physical track.
+
+---
+
 ## Repository Structure
 
 - `aura-core` — core architecture and shared interfaces
