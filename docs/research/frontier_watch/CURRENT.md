@@ -1,5 +1,13 @@
 # AURA Frontier Watch — Current Research Radar
 
+## December 24 — current decision delta
+
+[Report](2026/2026-12-24.md) · [中文](2026/2026-12-24.zh-CN.md) · [Handoff](2026/2026-12-24-handoff.md) · [中文交接](2026/2026-12-24-handoff.zh-CN.md).
+**M9a unchanged:** active branch cd8185dbe36676c1edd90031e13a105795b617d5 checked Dec24; Core v0.3/Nov12 commissioning only, no accepted neutrality/verifier in inspected records, live server unverified. Separate D2.58 physical digital prototype: wrist approach/release clearance and transport stability; no real validation.
+**New:** Successful but Lucky (physical-margin data repair, sim only), PIVOT Dec22 reference progress (different from Dec8 PIVOT; simulator preview and valid-order caveat), CALM last-mile failure conditional benefit, SLOVA camera sensitivity trade-off, ExoDyn dynamic interception, BART Dec17 beta code, DexWLA scoped latency. Lookbacks COHERE library/reset and ToyBlocks controlled axes (Table5/prose discrepancy). Rechecked upstream LIBERO-Belt, Bayesian-RUA, AtomHarness Dec21 v2, ProBE, Cardea, WISP, optimizer audit, R2S2R asset-only, Robocurve preview, π1/FAR. OpenLambda Dec23 StarVLA support. **Zero newly nominated experiments**; existing freshness/invalidation only after sensing acceptance, N2/U2 design references. All else backlog; no urgent trigger, new runs, assignments or Feishu sync. WP1–WP4 extended.
+
+---
+
 ## December 17 — current decision delta
 
 [Report](2026/2026-12-17.md) · [中文](2026/2026-12-17.zh-CN.md) · [Handoff](2026/2026-12-17-handoff.md) · [中文交接](2026/2026-12-17-handoff.zh-CN.md).

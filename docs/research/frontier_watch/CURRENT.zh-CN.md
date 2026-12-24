@@ -1,5 +1,13 @@
 # AURA 前沿观察：当前研究雷达
 
+## 12月24日 — 当前决策增量
+
+[中文周报](2026/2026-12-24.zh-CN.md) · [English](2026/2026-12-24.md) · [中文交接](2026/2026-12-24-handoff.zh-CN.md) · [Handoff](2026/2026-12-24-handoff.md)。
+**M9a不变：**12月24日核实活动分支cd8185dbe36676c1edd90031e13a105795b617d5；Core v0.3/11月12日仅调试；所查无已验收中立性/验证器，实时服务器未核实。独立实体D2.58数字样机：进入/释放撤出及搬运稳定性，无实物验证。
+**新增：**Successful but Lucky物理裕量数据修复（仅仿真）、12月22日PIVOT参考进展（不同于8日PIVOT；仿真预览/合法顺序局限）、CALM末段失败条件性收益、SLOVA相机敏感性权衡、ExoDyn动态拦截、BART 17日beta代码、DexWLA限定时延。回顾COHERE库/重置与ToyBlocks受控变化轴（表5/正文不一致）。复核上游LIBERO-Belt、Bayesian-RUA、AtomHarness 21日v2、ProBE、Cardea、WISP、优化器审计、R2S2R仅资产、Robocurve预览、π1/FAR。OpenLambda 23日StarVLA支持。**零新增实验提名**；传感验收后原时效/失效，N2/U2仅设计参考。其余BACKLOG，无紧急触发、新运行、分工或飞书同步。延伸WP1–WP4。
+
+---
+
 ## 12月17日 — 当前决策增量
 
 [中文周报](2026/2026-12-17.zh-CN.md) · [English](2026/2026-12-17.md) · [中文交接](2026/2026-12-17-handoff.zh-CN.md) · [Handoff](2026/2026-12-17-handoff.md)。
