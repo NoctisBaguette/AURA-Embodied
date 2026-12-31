@@ -1,5 +1,13 @@
 # AURA Frontier Watch — Current Research Radar
 
+## December 31 — current decision delta
+
+[Report](2026/2026-12-31.md) · [中文](2026/2026-12-31.zh-CN.md) · [Handoff](2026/2026-12-31-handoff.md) · [中文交接](2026/2026-12-31-handoff.zh-CN.md).
+**M9a unchanged:** active cd8185dbe36676c1edd90031e13a105795b617d5 checked Dec31; Core v0.3/Nov12 commissioning only, no accepted neutrality/verifier in inspected records; live server unverified. **New:** ORA model/interface interaction and budget/privilege caveat (v0.1.1 Dec30), Obs2Act text vs executable perception and regressions, ProDigi, XMan-VLA, Hypa and Xiaomi-Robotics-2 (official release plan, not weights). Upstream source rechecks GroundedRUA, EmbodiedPerf, RUA-R1 v2, MoRA-World, Robo-Pi, DexGauge, RAP, PipeKV. Zero new experiment nominations; U1 design reference for existing freshness/invalidation after sensing acceptance. No urgent trigger, new runs, assigned work or Feishu sync; WP1–WP4 extended. No trend-ledger change: reinforces existing hypotheses.
+
+---
+
+
 ## December 24 — current decision delta
 
 [Report](2026/2026-12-24.md) · [中文](2026/2026-12-24.zh-CN.md) · [Handoff](2026/2026-12-24-handoff.md) · [中文交接](2026/2026-12-24-handoff.zh-CN.md).
